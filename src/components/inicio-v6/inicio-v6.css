@@ -63,6 +63,13 @@ html.lenis, html.lenis body { height: auto; }
 .iv6 .no { position: absolute; z-index: 4; width: 11px; height: 11px; border-radius: 50%; border: 1px solid var(--tinta); background: var(--tinta);
   left: calc(16px + var(--rail-x) - 5px); top: calc(var(--bloco) + 14px); transition: background-color 0.4s var(--ease-out); }
 .iv6.mov .no:not(.aceso) { background: var(--papel); }
+/* Estado inicial do movimento já no HTML pré-renderizado (a classe .mov só chega com o JS): o fio nasce
+   zerado, de onde o GSAP o desenha (fromTo scaleY 0 → 1), e os nós nascem vazios. Sem isso o fio cheio
+   apareceria e sumiria para se desenhar. Com "menos movimento" nada disto vale: o fio fica inteiro. */
+@media (prefers-reduced-motion: no-preference) {
+  .iv6 .fio { transform: scaleY(0); }
+  .iv6 .no:not(.aceso) { background: var(--papel); }
+}
 .iv6 .rotulo { font-size: 0.9375rem; color: var(--fraca); letter-spacing: 0.01em; }
 .iv6 h1, .iv6 h2 { font-weight: 300; text-wrap: balance; }
 .iv6 h1 { font-size: var(--t-display); line-height: 1.03; letter-spacing: -0.04em; max-width: 15ch; }
