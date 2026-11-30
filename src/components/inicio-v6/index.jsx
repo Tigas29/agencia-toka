@@ -5,6 +5,8 @@ import { montaMovimento } from "./movimento";
 import { track } from "./track";
 
 const PAPEL = "#FAF9F6";
+// Mesmo título do index.html e da página no ar; /privacidade e /termos trocam o título e não devolvem.
+const TITULO = "Toka · A assessoria do caminho do paciente até você";
 let ultimaVisualizacao = 0;
 
 /**
@@ -22,6 +24,7 @@ export default function InicioV6() {
 
   useLayoutEffect(() => {
     // O fundo do documento acompanha o papel enquanto a home está montada.
+    document.title = TITULO;
     const html = document.documentElement.style;
     const body = document.body.style;
     const antes = [html.backgroundColor, body.backgroundColor];
