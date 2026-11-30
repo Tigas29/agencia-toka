@@ -24,9 +24,17 @@
 
   --topo: 64px;
   --maxw: 1280px;
-  --rail: 0px; --rail-x: 0px; --rail-r: 0px;
+  --rail: 18px; --rail-x: 3px; --rail-r: 0px;
   --bloco: clamp(72px, 8.5vw, 136px);
+  /* papel tipográfico do cartaz: uma frase em escala de capa */
+  --t-poster: clamp(2.75rem, 1rem + 7.4vw, 9.25rem);
+  --t-statement: clamp(2.5rem, 1rem + 5.3vw, 6.6rem);
+  --t-giant: clamp(6rem, 2rem + 11.5vw, 13.5rem);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   color-scheme: light;
+}
+@media (min-width: 600px) {
+  .iv6 { --rail: 28px; --rail-x: 6px; }
 }
 @media (min-width: 900px) {
   .iv6 { --rail: 104px; --rail-x: 44px; --rail-r: 40px; }
@@ -44,17 +52,17 @@ html.lenis, html.lenis body { height: auto; }
 .iv6 .in { position: relative; max-width: var(--maxw); margin-inline: auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .iv6 .col { padding-left: var(--rail); padding-right: var(--rail-r); }
-@media (min-width: 600px) and (max-width: 899px) {
-  .iv6 .col { padding-inline: 24px; }
-}
 .iv6 .bloco > .in { padding-block: var(--bloco); }
 .iv6 section { scroll-margin-top: var(--topo); }
-/* O fio da margem: um traço por seção, e as seções encostam, então lê como um só. */
-.iv6 .rail > .in::before { content: ""; position: absolute; top: 0; bottom: 0; width: 1px; display: none;
-  left: calc(max(16px, env(safe-area-inset-left, 0px)) + var(--rail-x)); background: var(--fio); }
-@media (min-width: 900px) {
-  .iv6 .rail > .in::before { display: block; }
-}
+/* O fio do caminho: uma linha só pela página, com um nó por seção. */
+.iv6 main { position: relative; }
+.iv6 .fio { position: absolute; top: 0; bottom: var(--fio-fim, 56px); width: 1px; z-index: 3; pointer-events: none;
+  left: calc(max(0px, (100% - var(--maxw)) / 2) + 16px + var(--rail-x)); background: var(--fio); transform-origin: top; }
+.iv6 .fio-on { display: none; position: absolute; inset: 0 auto 0 -0.5px; width: 2px; background: var(--tinta); transform-origin: top; transform: scaleY(0); }
+.iv6.mov .fio-on { display: block; }
+.iv6 .no { position: absolute; z-index: 4; width: 11px; height: 11px; border-radius: 50%; border: 1px solid var(--tinta); background: var(--tinta);
+  left: calc(16px + var(--rail-x) - 5px); top: calc(var(--bloco) + 14px); transition: background-color 0.4s var(--ease-out); }
+.iv6.mov .no:not(.aceso) { background: var(--papel); }
 .iv6 .rotulo { font-size: 0.9375rem; color: var(--fraca); letter-spacing: 0.01em; }
 .iv6 h1, .iv6 h2 { font-weight: 300; text-wrap: balance; }
 .iv6 h1 { font-size: var(--t-display); line-height: 1.03; letter-spacing: -0.04em; max-width: 15ch; }
@@ -114,17 +122,31 @@ html.lenis, html.lenis body { height: auto; }
   .iv6 .abre .texto > .in { width: 100%; }
   .iv6 .abre .texto .col { max-width: calc(54vw - max(0px, (100vw - var(--maxw)) / 2) - 16px - 48px); }
 }
-/* ---------- 2 · O Brasil hoje ---------- */
-.iv6 .numeros { display: grid; grid-template-columns: 1fr; margin-top: 56px; border-top: 1px solid var(--linha); }
-.iv6 .num { padding-block: 28px; display: flex; flex-direction: column; gap: 12px; }
+/* ---------- 2 · O Brasil hoje: os números em escala de capa ---------- */
+.iv6 .numeros { display: grid; grid-template-columns: 1fr; margin-top: 48px; border-top: 1px solid var(--linha); }
+.iv6 .num { padding-block: 24px; display: flex; flex-direction: column; gap: 8px; }
 .iv6 .num + .num { border-top: 1px solid var(--linha); }
-.iv6 .num strong { font-weight: 300; font-size: clamp(4.5rem, 2rem + 8vw, 9rem); line-height: 0.9; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; }
-.iv6 .num p { font-size: var(--t-lead); color: var(--corpo); max-width: 24em; line-height: 1.45; }
+.iv6 .num strong { font-weight: 300; font-size: var(--t-giant); line-height: 0.86; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; }
+.iv6 .num p { font-size: var(--t-lead); color: var(--corpo); max-width: 22em; line-height: 1.45; }
 .iv6 .fontes { margin-top: 24px; font-size: 0.8125rem; color: var(--fraca); }
-@media (min-width: 700px) {
-  .iv6 .numeros { grid-template-columns: 1fr 1fr; }
-  .iv6 .num { padding: 36px 36px 0 0; }
-  .iv6 .num + .num { border-top: 0; border-left: 1px solid var(--linha); padding-left: 36px; }
+@media (min-width: 900px) {
+  .iv6 .tela { min-height: 100svh; display: flex; align-items: center; }
+  .iv6 .tela > .in { width: 100%; }
+  .iv6 #brasil .col { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: clamp(40px, 6vw, 96px); align-content: center; }
+  .iv6 #brasil .pilha { grid-column: 1; grid-row: 1; }
+  .iv6 #brasil .numeros { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; }
+  .iv6 #brasil .fontes { grid-column: 1; grid-row: 2; align-self: end; margin-top: 32px; max-width: 28em; }
+  .iv6 .num { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 32px; padding-block: 28px; }
+  .iv6 .num p { max-width: 15em; padding-bottom: 0.6em; }
+  .iv6 #brasil h2 { font-size: clamp(1.75rem, 1rem + 1.6vw, 2.6rem); max-width: 14ch; }
+}
+
+/* ---------- 3 · Por que o caminho importa: uma afirmação, sozinha ---------- */
+.iv6 .intro h2 { font-size: var(--t-statement); line-height: 1.0; letter-spacing: -0.05em; max-width: 14ch; }
+.iv6 .intro .lead { margin-top: 36px; }
+@media (min-width: 900px) {
+  .iv6 .intro .pilha { width: 100%; }
+  .iv6 .intro .lead { align-self: flex-end; margin-top: 56px; max-width: 24em; }
 }
 .iv6 .intro > .in { padding-bottom: 56px; }
 /* ---------- 3 · A cena dos três trechos ---------- */
@@ -168,8 +190,8 @@ html.lenis, html.lenis body { height: auto; }
   .iv6.cena-on .a-t .grade { width: 100%; }
   .iv6.cena-on .a-md .foto img, .iv6.cena-on .a-md .foto video { height: min(62svh, 600px); aspect-ratio: auto; }
   .iv6.cena-on .a-fio, .iv6.cena-on .a-fio-ativo { display: block; position: absolute; top: 0; bottom: 0; width: 1px;
-      left: calc(max(16px, env(safe-area-inset-left, 0px)) + var(--rail-x)); }
-  .iv6.cena-on .a-fio { background: var(--fio); }
+      left: var(--rail-x); }
+  .iv6.cena-on .a-fio { background: transparent; }
   .iv6.cena-on .a-fio-ativo { background: var(--tinta); width: 2px; margin-left: -0.5px; transform-origin: top; transform: scaleY(0); }
   .iv6 .a-ponto { position: absolute; left: -5px; width: 11px; height: 11px; border-radius: 50%; border: 1px solid var(--tinta); background: var(--papel); transition: background-color 0.4s; }
   .iv6 .a-ponto.aceso { background: var(--tinta); }
@@ -257,9 +279,14 @@ html.lenis, html.lenis body { height: auto; }
 .iv6 .ui-painel img { width: 100%; border-radius: 6px; border: 1px solid rgba(18, 26, 48, 0.08); }
 /* ---------- Fecho, como trabalhamos, acesso, diagnóstico, convite ---------- */
 .iv6 .fecho > .in { padding-top: clamp(96px, 10vw, 160px); }
-.iv6 .mapa { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 52px; }
+.iv6 .fecho h2.grande { font-size: var(--t-poster); line-height: 0.96; letter-spacing: -0.055em; max-width: 12ch; }
+.iv6 #como h2.grande { font-size: var(--t-statement); line-height: 1.0; letter-spacing: -0.05em; max-width: 13ch; }
+.iv6 .mapa { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: clamp(40px, 6vw, 88px); }
 .iv6 .mapa-linha { position: absolute; top: 5px; right: 0; height: 1px; background: var(--fio); left: calc(-1 * var(--rail) + var(--rail-x)); transform-origin: left; }
-.iv6 .mapa li { display: flex; flex-direction: column; gap: 16px; font-size: var(--t-item); font-weight: 300; }
+.iv6 .mapa li { display: flex; flex-direction: column; gap: 16px; font-size: clamp(1.0625rem, 0.9rem + 0.9vw, 1.6rem); font-weight: 300; letter-spacing: -0.01em; }
+@media (max-width: 420px) {
+  .iv6 .mapa li { font-size: 0.9375rem; }
+}
 .iv6 .mapa li span { position: relative; width: 11px; height: 11px; border-radius: 50%; background: var(--tinta); }
 .iv6 .sangria { overflow: hidden; }
 .iv6 .sangria img, .iv6 .sangria video { width: 100%; height: clamp(320px, 56vw, 780px); object-fit: cover; }
@@ -288,12 +315,8 @@ html.lenis, html.lenis body { height: auto; }
   .iv6 .passos-linha { display: block; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--tinta); transform-origin: left; }
   .iv6 .passos::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--linha); }
 }
-.iv6 .convite .fim { width: 30px; margin-top: 72px; }
-@media (min-width: 900px) {
-  .iv6 .convite > .in { padding-bottom: calc(var(--bloco) + 40px); }
-  .iv6 .convite > .in::before { bottom: 54px; }
-  .iv6 .convite .fim { position: absolute; margin: 0; bottom: 28px; left: calc(max(16px, env(safe-area-inset-left, 0px)) + var(--rail-x) - 14.5px); }
-}
+.iv6 .convite > .in { padding-bottom: calc(var(--bloco) + 72px); }
+.iv6 .convite .fim { position: absolute; bottom: 28px; width: 44px; height: auto; left: calc(16px + var(--rail-x) - 22px); }
 .iv6 .rodape > .in { padding-block: 0 48px; }
 .iv6 .rodape .col > div { border-top: 1px solid var(--linha); padding-top: 40px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
 .iv6 .rodape .assina { margin-top: 12px; font-size: 0.9375rem; color: var(--corpo); }

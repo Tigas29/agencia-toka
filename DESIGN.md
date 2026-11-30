@@ -24,6 +24,25 @@ typography:
     fontWeight: 300
     lineHeight: 1.07
     letterSpacing: "-0.035em"
+  poster:
+    fontFamily: "Host Grotesk, Helvetica Neue, Arial, system-ui, sans-serif"
+    fontSize: "clamp(2.75rem, 1rem + 7.4vw, 9.25rem)"
+    fontWeight: 300
+    lineHeight: 0.96
+    letterSpacing: "-0.055em"
+  statement:
+    fontFamily: "Host Grotesk, Helvetica Neue, Arial, system-ui, sans-serif"
+    fontSize: "clamp(2.5rem, 1rem + 5.3vw, 6.6rem)"
+    fontWeight: 300
+    lineHeight: 1
+    letterSpacing: "-0.05em"
+  numeral-giant:
+    fontFamily: "Host Grotesk, Helvetica Neue, Arial, system-ui, sans-serif"
+    fontSize: "clamp(6rem, 2rem + 11.5vw, 13.5rem)"
+    fontWeight: 300
+    lineHeight: 0.86
+    letterSpacing: "-0.06em"
+    fontFeature: "tnum"
   numeral:
     fontFamily: "Host Grotesk, Helvetica Neue, Arial, system-ui, sans-serif"
     fontSize: "2.75rem"
@@ -106,7 +125,7 @@ components:
 
 Este arquivo é o recorte do site para quem desenha tela. A fonte única da identidade da Toka é `Projects/TOKA COMPANY/ ID. VISUAL /DESIGN SYSTEM/design-system.md`, no workspace do Tiago, fora deste repo. Em conflito, vale aquele arquivo. Ele também guarda as regras de vídeo, carrossel e logo, que não estão aqui.
 
-A página é o caminho do paciente até o médico. Um fio navy de 1 px desce pela margem esquerda (a partir de 900 px) e acende um ponto em cada trecho: encontrado, entendido, escolhido. Toda tela nova responde a uma pergunta: por onde o caminho passa aqui? A marca é sóbria, requintada e clara. O requinte vem da contenção: papel quase branco, navy fino em Host Grotesk 300, foto real do mundo do médico e nada sobrando. A rolagem conduz: o conteúdo entra em sequência, as cenas seguram enquanto o texto é lido, e com "menos movimento" ligado a página fica parada.
+A página é o caminho do paciente até o médico. Um fio navy de 1 px desce pela margem esquerda, numa linha só do topo da página ao símbolo da Toka, e acende um nó em cada seção e em cada trecho: encontrado, entendido, escolhido. Toda tela nova responde a uma pergunta: por onde o caminho passa aqui? A marca é sóbria, requintada e clara. O requinte vem da contenção: papel quase branco, navy fino em Host Grotesk 300, foto real do mundo do médico e nada sobrando. A rolagem conduz: o conteúdo entra em sequência, as cenas seguram enquanto o texto é lido, e com "menos movimento" ligado a página fica parada.
 
 A marca não é "cara de IA" (creme + serifa + dourado + fio fino + esfera), não é misteriosa (foto escura, preto e branco carregado) e não é catálogo de agência.
 
@@ -115,7 +134,8 @@ A marca não é "cara de IA" (creme + serifa + dourado + fio fino + esfera), nã
 **Key Characteristics:**
 - Uma cor só no site: o navy. O papel domina, e a foto varia de tamanho.
 - Letra fina (300) em título; o corpo fica em 400.
-- O caminho desenhado: um fio de 1 px e pontos de 9 a 11 px.
+- O caminho desenhado: um fio único de 1 px, nós de 9 a 11 px e o trecho já percorrido em 2 px.
+- Escala de cartaz: as afirmações e os dois números da página crescem até a escala de capa, e o resto fica em escala de texto.
 - Geometria reta na página; a curva fica para as telas de exemplo.
 - Foto real com um tratamento só.
 - Movimento conduzido pela rolagem; com `prefers-reduced-motion`, nada se move.
@@ -135,12 +155,12 @@ Papel quase branco e um navy só, em quatro forças: título, corpo, apoio e lin
 - **Apoio** (#646978): rótulo de seção, legenda e rodapé (5,2:1 sobre o papel). Nunca abaixo de 16 px sobre foto.
 - **Cinza de Interface** (#F1F0EC): atrás de foto e de quadro, e nas bolhas e colunas das telas de exemplo.
 - **Linha** (rgba(18, 26, 48, 0.18)): divisor de seção, borda do topo, linha entre passos.
-- **Fio** (rgba(18, 26, 48, 0.4)): o fio do caminho, sempre com 1 px.
+- **Fio** (rgba(18, 26, 48, 0.4)): o fio do caminho, com 1 px. O trecho já percorrido usa o Navy Tinta.
 
 ### Named Rules
 **The Uma Cor Rule.** O site tem uma cor: o navy. O âmbar `#E9A400` é do vídeo e não entra em página, nem como destaque, nem em botão.
 
-**The Fio Fino Rule.** O fio do caminho tem 1 px e não engrossa. A leveza vem da espessura.
+**The Fio Fino Rule.** O fio do caminho tem 1 px e é uma linha só pela página inteira. Só o trecho já percorrido engrossa, para 2 px, e é navy. A leveza vem da espessura.
 
 ## Typography
 
@@ -153,7 +173,10 @@ Papel quase branco e um navy só, em quatro forças: título, corpo, apoio e lin
 ### Hierarchy
 - **Display** (300, clamp(2.375rem → 4.5rem), 1.02, −0.04em): título de abertura e de cena. Caixa de sentença, `text-wrap: balance`.
 - **Headline** (300, clamp(2rem → 3.6rem), 1.07, −0.035em): título de seção, até 20ch de largura.
-- **Numeral** (300, 2.75rem, 1, −0.04em, tabular): o número dos passos e os números grandes.
+- **Poster** (300, clamp(2.75rem → 9.25rem), 0.96, −0.055em, até 12ch): a frase de cartaz, uma por tela ("Se um trecho falha, os outros não salvam.").
+- **Statement** (300, clamp(2.5rem → 6.6rem), 1, −0.05em, até 14ch): a afirmação de seção ("Por que o caminho importa" e "Como trabalhamos").
+- **Numeral giant** (300, clamp(6rem → 13.5rem), 0.86, −0.06em, tabular): os dois números do "Brasil hoje".
+- **Numeral** (300, 2.75rem, 1, −0.04em, tabular): o número dos passos.
 - **Title** (400, 1.3125rem, −0.01em): título de passo e de item.
 - **Lead** (400, clamp(1.125rem → 1.375rem), 1.5): o parágrafo que abre a seção, em Corpo, até 34em.
 - **Body** (400, 1.0625rem, 1.55): texto corrido.
@@ -161,6 +184,8 @@ Papel quase branco e um navy só, em quatro forças: título, corpo, apoio e lin
 
 ### Named Rules
 **The Letra Fina Rule.** Título é 300. Negrito não faz manchete na Toka.
+
+**The Cartaz Rule.** A escala de capa é de uma frase ou de um número por tela, nunca de um parágrafo. Cartaz tem uma tela inteira e muito papel em volta; o corpo do texto fica em escala de leitura.
 
 **The Uma Família Rule.** Só Host Grotesk. Cormorant (erra o acento), EB Garamond, Poppins, Nunito Sans e Playfair são legado. Archivo, Geist, Instrument e Jost são de clientes.
 
@@ -170,7 +195,7 @@ Papel quase branco e um navy só, em quatro forças: título, corpo, apoio e lin
 - **Ritmo vertical:** cada bloco abre e fecha com clamp(72px, 8.5vw, 136px).
 - **Texto e mídia:** em telas largas, 5fr para o texto e 6fr para a mídia, com gap de clamp(40px, 6vw, 96px). No celular, uma coluna só.
 - **Passos:** três colunas a partir de 800 px, com a linha do topo que se desenha em navy. Abaixo disso, a lista vira pilha separada por Linha.
-- **O fio da margem:** aparece a partir de 900 px, um traço por seção, e acende um ponto de 11 px no trecho ativo.
+- **O fio:** uma linha única, do topo do conteúdo ao símbolo da Toka (44 px), na margem esquerda: a 44 px da coluna a partir de 900 px e a 3 px (6 px a partir de 600 px) no celular, onde o conteúdo ganha uma margem de 18 px (28 px a partir de 600 px). Um nó de 11 px por seção; ele enche quando a seção chega a 66% da altura da tela. O trecho percorrido, em 2 px, vai até 62% da altura da tela.
 - **Cena presa:** a partir de 900 px de largura e 580 px de altura, os trechos ficam presos à tela enquanto a rolagem avança. No celular não há cena presa.
 - **Quebras usadas:** 600, 700, 800, 900 e 1000 px.
 - **Foto:** 4/3 no celular e 5/4 a partir de 600 px; dentro da cena, a altura vai até min(62svh, 600px). O tamanho varia de seção para seção, de tela cheia a quadro pequeno.
@@ -208,9 +233,11 @@ A página é reta: botão de canto vivo (0), divisor de 1 px e foto sem arredond
 - **Progresso do caminho:** quando a página entra nos trechos, os links somem para cima (0,35 s) e no lugar entram os 3 pontos de 9 px (encontrado · entendido · escolhido), que acendem conforme a rolagem.
 
 ### O fio do caminho (assinatura)
-- Um traço vertical de 1 px na cor Fio, na margem esquerda, a partir de 900 px.
+- Uma linha vertical de 1 px na cor Fio, única, na margem esquerda, em todas as larguras. O trecho já percorrido (2 px, Navy Tinta) acompanha a leitura.
 - Cada trecho tem um ponto de 11 px com contorno navy e miolo Papel. O miolo vira navy quando o trecho está ativo (0,4 s).
-- O fio termina no símbolo da Toka.
+- Um nó de 11 px abre cada seção; o miolo é Papel e vira navy quando a seção chega (0,4 s).
+- Na cena dos trechos, os três pontos ficam sobre o mesmo fio.
+- O fio termina no símbolo da Toka, de 44 px, e se desenha de cima para baixo ao abrir a página (2,2 s, ease-out forte). Com `prefers-reduced-motion` ele fica estático, inteiro e sem o trecho percorrido.
 
 ### Telas de exemplo
 - **Character:** interface de verdade em miniatura, para mostrar o que a Toka faz sem foto de computador.

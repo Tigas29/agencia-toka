@@ -1,5 +1,6 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { CustomEase } from "gsap/CustomEase";
 import Lenis from "lenis";
 
 /**
@@ -18,6 +19,7 @@ export function montaMovimento(raiz) {
   const q = (sel) => raiz.querySelector(sel);
   const qa = (sel) => Array.from(raiz.querySelectorAll(sel));
   const topo = q("#topo");
+  const main = q("main");
   const progresso = qa("#topo .progresso li");
   const limpezas = [];
   let lenis = null;
@@ -53,6 +55,22 @@ export function montaMovimento(raiz) {
   mqReduz.addEventListener("change", aoMudarPreferencia);
   limpezas.push(() => mqReduz.removeEventListener("change", aoMudarPreferencia));
 
+  // O fio do caminho termina no símbolo da Toka: mede de onde ele para (vale também sem movimento).
+  const fim = q(".convite .fim");
+  const medeFio = () => {
+    if (!fim || !main) return;
+    const r = fim.getBoundingClientRect();
+    const dist = main.getBoundingClientRect().bottom - (r.top + r.height / 2);
+    main.style.setProperty("--fio-fim", Math.max(0, Math.round(dist)) + "px");
+  };
+  medeFio();
+  if (window.ResizeObserver) {
+    const ro = new ResizeObserver(medeFio);
+    ro.observe(main);
+    limpezas.push(() => ro.disconnect());
+  }
+  limpezas.push(() => main && main.style.removeProperty("--fio-fim"));
+
   // Âncoras: a rolagem suave sabe onde cada seção caiu depois das cenas presas.
   const aoClicar = (e) => {
     const a = e.target.closest("[data-ir]");
@@ -74,7 +92,10 @@ export function montaMovimento(raiz) {
   ajustaVideos();
   if (reduz) return limpa;
 
-  gsap.registerPlugin(ScrollTrigger);
+  gsap.registerPlugin(ScrollTrigger, CustomEase);
+  CustomEase.create("iv6Out", "0.23,1,0.32,1");
+  raiz.classList.add("mov");
+  limpezas.push(() => raiz.classList.remove("mov"));
   lenis = new Lenis({ lerp: 0.13, wheelMultiplier: 1.1 });
   lenis.on("scroll", ScrollTrigger.update);
   const tick = (t) => lenis.raf(t * 1000);
@@ -97,6 +118,27 @@ export function montaMovimento(raiz) {
 
   let mm = null;
   const ctx = gsap.context(() => {
+    // O fio: desenha ao abrir e o trecho aceso acompanha a leitura; cada seção acende o seu nó.
+    const fio = q(".fio");
+    const fioOn = q(".fio-on");
+    gsap.fromTo(fio, { scaleY: 0 }, { scaleY: 1, duration: 2.2, ease: "iv6Out" });
+    let mainTopo = 0, fioAlt = 1;
+    const calcFio = () => {
+      mainTopo = main.getBoundingClientRect().top + window.scrollY;
+      fioAlt = fio.offsetHeight || 1;
+    };
+    calcFio();
+    const setFio = gsap.quickSetter(fioOn, "scaleY");
+    const atualizaFio = () => {
+      const y = window.scrollY + window.innerHeight * 0.62 - mainTopo;
+      setFio(Math.min(1, Math.max(0, y / fioAlt)));
+    };
+    ScrollTrigger.create({ start: 0, end: "max", onUpdate: atualizaFio, onRefresh: () => { calcFio(); medeFio(); atualizaFio(); } });
+    atualizaFio();
+    qa(".no").forEach((no) => {
+      ScrollTrigger.create({ trigger: no, start: "top 66%", onEnter: () => no.classList.add("aceso"), onLeaveBack: () => no.classList.remove("aceso") });
+    });
+
     // Números que recontam ao aparecer (o valor final já está no HTML).
     qa("[data-conta]").forEach((el) => {
       const fim = +el.getAttribute("data-conta");

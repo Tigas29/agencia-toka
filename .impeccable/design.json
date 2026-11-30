@@ -1,354 +1,380 @@
 {
- "schemaVersion": 2,
- "generatedAt": "2026-11-30T18:55:39.502137+00:00",
- "title": "Design System: Toka",
- "extensions": {
-  "colorMeta": {
-   "papel": {
-    "role": "neutral",
-    "displayName": "Papel",
-    "canonical": "oklch(98.2% 0.004 91.4)",
-    "tonalRamp": [
-     "#0B0B0B",
-     "#252524",
-     "#424240",
-     "#62615F",
-     "#838280",
-     "#A5A5A3",
-     "#C9C9C8",
-     "#EEEEEE"
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T21:20:04.800131+00:00",
+  "title": "Design System: Toka",
+  "extensions": {
+    "colorMeta": {
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "oklch(98.2% 0.004 91.4)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252524",
+          "#424240",
+          "#62615F",
+          "#838280",
+          "#A5A5A3",
+          "#C9C9C8",
+          "#EEEEEE"
+        ]
+      },
+      "branco": {
+        "role": "neutral",
+        "displayName": "Branco",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "tinta": {
+        "role": "primary",
+        "displayName": "Navy Tinta",
+        "canonical": "oklch(22.3% 0.045 267.6)",
+        "tonalRamp": [
+          "#0A0B0E",
+          "#21252D",
+          "#3B4251",
+          "#576178",
+          "#78829A",
+          "#9DA5B7",
+          "#C4C9D4",
+          "#ECEEF3"
+        ]
+      },
+      "tinta-hover": {
+        "role": "primary",
+        "displayName": "Navy Aceso",
+        "canonical": "oklch(31.3% 0.059 264.8)",
+        "tonalRamp": [
+          "#090B0F",
+          "#202530",
+          "#384256",
+          "#53617F",
+          "#7382A2",
+          "#9AA5BD",
+          "#C2C9D8",
+          "#EBEEF5"
+        ]
+      },
+      "corpo": {
+        "role": "neutral",
+        "displayName": "Corpo",
+        "canonical": "oklch(31.9% 0.035 268.7)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#22252C",
+          "#3D424E",
+          "#5A6173",
+          "#7A8296",
+          "#9FA5B3",
+          "#C5C9D2",
+          "#EDEEF2"
+        ]
+      },
+      "fraca": {
+        "role": "neutral",
+        "displayName": "Apoio",
+        "canonical": "oklch(52.2% 0.024 270.9)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#23252A",
+          "#3F424A",
+          "#5D616E",
+          "#7D8290",
+          "#A1A5AF",
+          "#C7C9CF",
+          "#EDEEF1"
+        ]
+      },
+      "cinza-ui": {
+        "role": "neutral",
+        "displayName": "Cinza de Interface",
+        "canonical": "oklch(95.5% 0.005 95.1)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252524",
+          "#424240",
+          "#62615E",
+          "#83827F",
+          "#A5A5A3",
+          "#C9C9C8",
+          "#EEEEEE"
+        ]
+      },
+      "linha": {
+        "role": "neutral",
+        "displayName": "Linha",
+        "canonical": "rgba(18, 26, 48, 0.18)"
+      },
+      "fio": {
+        "role": "neutral",
+        "displayName": "Fio",
+        "canonical": "rgba(18, 26, 48, 0.4)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Título de abertura e de cena."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título de seção."
+      },
+      "poster": {
+        "displayName": "Poster",
+        "purpose": "A frase de cartaz, uma por tela."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Afirmação de seção em escala de capa."
+      },
+      "numeral-giant": {
+        "displayName": "Numeral giant",
+        "purpose": "Os dois números do Brasil hoje, tabulares."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Número dos passos, tabular."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Título de passo e item."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Parágrafo de abertura de seção."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Texto do botão."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rótulo de seção e link do topo."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tela-flutuando",
+        "value": "0 18px 36px -20px rgba(18, 26, 48, 0.35), 0 1px 4px rgba(18, 26, 48, 0.06)",
+        "purpose": "Tela de exemplo no carrossel do celular."
+      },
+      {
+        "name": "tela-em-cena",
+        "value": "0 40px 70px -30px rgba(18, 26, 48, 0.32), 0 2px 6px rgba(18, 26, 48, 0.06)",
+        "purpose": "Tela de exemplo em 3D na cena presa."
+      },
+      {
+        "name": "cartao-crm",
+        "value": "0 1px 2px rgba(18,26,48,.08)",
+        "purpose": "Cartão de lead dentro da tela de CRM."
+      }
+    ],
+    "motion": [
+      {
+        "name": "rolagem",
+        "value": "Lenis lerp 0.13",
+        "purpose": "Rolagem suave da página inteira."
+      },
+      {
+        "name": "entrada",
+        "value": "GSAP power2.out",
+        "purpose": "Entrada de bloco e de tela."
+      },
+      {
+        "name": "cena",
+        "value": "ScrollTrigger scrub 0.5",
+        "purpose": "Cena atrelada à rolagem (abertura, trechos)."
+      },
+      {
+        "name": "estado",
+        "value": "0.2s–0.4s ease",
+        "purpose": "Hover do botão (0,2 s), troca do topo (0,35 s), ponto que acende (0,3–0,4 s)."
+      },
+      {
+        "name": "contador",
+        "value": "1.4s power2.out",
+        "purpose": "Número que conta ao entrar na tela."
+      },
+      {
+        "name": "menos-movimento",
+        "value": "prefers-reduced-motion: reduce → página parada",
+        "purpose": "Acessibilidade."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "600px"
+      },
+      {
+        "name": "md",
+        "value": "700px"
+      },
+      {
+        "name": "passos",
+        "value": "800px"
+      },
+      {
+        "name": "fio",
+        "value": "900px"
+      },
+      {
+        "name": "lg",
+        "value": "1000px"
+      }
     ]
-   },
-   "branco": {
-    "role": "neutral",
-    "displayName": "Branco",
-    "canonical": "oklch(100.0% 0.000 89.9)",
-    "tonalRamp": [
-     "#0B0B0B",
-     "#252525",
-     "#424242",
-     "#616161",
-     "#828282",
-     "#A5A5A5",
-     "#C9C9C9",
-     "#EEEEEE"
-    ]
-   },
-   "tinta": {
-    "role": "primary",
-    "displayName": "Navy Tinta",
-    "canonical": "oklch(22.3% 0.045 267.6)",
-    "tonalRamp": [
-     "#0A0B0E",
-     "#21252D",
-     "#3B4251",
-     "#576178",
-     "#78829A",
-     "#9DA5B7",
-     "#C4C9D4",
-     "#ECEEF3"
-    ]
-   },
-   "tinta-hover": {
-    "role": "primary",
-    "displayName": "Navy Aceso",
-    "canonical": "oklch(31.3% 0.059 264.8)",
-    "tonalRamp": [
-     "#090B0F",
-     "#202530",
-     "#384256",
-     "#53617F",
-     "#7382A2",
-     "#9AA5BD",
-     "#C2C9D8",
-     "#EBEEF5"
-    ]
-   },
-   "corpo": {
-    "role": "neutral",
-    "displayName": "Corpo",
-    "canonical": "oklch(31.9% 0.035 268.7)",
-    "tonalRamp": [
-     "#0A0B0D",
-     "#22252C",
-     "#3D424E",
-     "#5A6173",
-     "#7A8296",
-     "#9FA5B3",
-     "#C5C9D2",
-     "#EDEEF2"
-    ]
-   },
-   "fraca": {
-    "role": "neutral",
-    "displayName": "Apoio",
-    "canonical": "oklch(52.2% 0.024 270.9)",
-    "tonalRamp": [
-     "#0B0B0D",
-     "#23252A",
-     "#3F424A",
-     "#5D616E",
-     "#7D8290",
-     "#A1A5AF",
-     "#C7C9CF",
-     "#EDEEF1"
-    ]
-   },
-   "cinza-ui": {
-    "role": "neutral",
-    "displayName": "Cinza de Interface",
-    "canonical": "oklch(95.5% 0.005 95.1)",
-    "tonalRamp": [
-     "#0B0B0B",
-     "#252524",
-     "#424240",
-     "#62615E",
-     "#83827F",
-     "#A5A5A3",
-     "#C9C9C8",
-     "#EEEEEE"
-    ]
-   },
-   "linha": {
-    "role": "neutral",
-    "displayName": "Linha",
-    "canonical": "rgba(18, 26, 48, 0.18)"
-   },
-   "fio": {
-    "role": "neutral",
-    "displayName": "Fio",
-    "canonical": "rgba(18, 26, 48, 0.4)"
-   }
   },
-  "typographyMeta": {
-   "display": {
-    "displayName": "Display",
-    "purpose": "Título de abertura e de cena."
-   },
-   "headline": {
-    "displayName": "Headline",
-    "purpose": "Título de seção."
-   },
-   "numeral": {
-    "displayName": "Numeral",
-    "purpose": "Número dos passos, tabular."
-   },
-   "title": {
-    "displayName": "Title",
-    "purpose": "Título de passo e item."
-   },
-   "lead": {
-    "displayName": "Lead",
-    "purpose": "Parágrafo de abertura de seção."
-   },
-   "body": {
-    "displayName": "Body",
-    "purpose": "Texto corrido."
-   },
-   "button": {
-    "displayName": "Button",
-    "purpose": "Texto do botão."
-   },
-   "label": {
-    "displayName": "Label",
-    "purpose": "Rótulo de seção e link do topo."
-   }
-  },
-  "shadows": [
-   {
-    "name": "tela-flutuando",
-    "value": "0 18px 36px -20px rgba(18, 26, 48, 0.35), 0 1px 4px rgba(18, 26, 48, 0.06)",
-    "purpose": "Tela de exemplo no carrossel do celular."
-   },
-   {
-    "name": "tela-em-cena",
-    "value": "0 40px 70px -30px rgba(18, 26, 48, 0.32), 0 2px 6px rgba(18, 26, 48, 0.06)",
-    "purpose": "Tela de exemplo em 3D na cena presa."
-   },
-   {
-    "name": "cartao-crm",
-    "value": "0 1px 2px rgba(18,26,48,.08)",
-    "purpose": "Cartão de lead dentro da tela de CRM."
-   }
+  "components": [
+    {
+      "name": "Botão primário",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "O único botão da página: aplicar para o diagnóstico.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Aplique para um diagnóstico <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:14px;background:#121A30;color:#FAF9F6;padding:16px 24px;min-height:48px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:1rem;text-decoration:none;border-radius:0;transition:background-color .2s ease} .ds-btn:hover{background:#22304F} .ds-btn:focus-visible{outline:2px solid #121A30;outline-offset:4px}"
+    },
+    {
+      "name": "Botão do topo",
+      "kind": "button",
+      "refersTo": "button-topo",
+      "description": "A mesma peça, menor, no topo fixo.",
+      "html": "<a class=\"ds-btn-topo\" href=\"#\">Aplique</a>",
+      "css": ".ds-btn-topo{display:inline-flex;align-items:center;background:#121A30;color:#FAF9F6;padding:10px 16px;min-height:44px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:.9375rem;text-decoration:none;transition:background-color .2s ease} .ds-btn-topo:hover{background:#22304F} .ds-btn-topo:focus-visible{outline:2px solid #121A30;outline-offset:4px}"
+    },
+    {
+      "name": "Link do topo",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Link de navegação em Corpo, navy no hover.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Como trabalhamos</a><a href=\"#\">Diagnóstico</a></nav>",
+      "css": ".ds-nav{display:flex;gap:32px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif} .ds-nav a{font-size:.9375rem;color:#2B3245;text-decoration:none} .ds-nav a:hover{color:#121A30} .ds-nav a:focus-visible{outline:2px solid #121A30;outline-offset:4px}"
+    },
+    {
+      "name": "Progresso do caminho",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Os 3 pontos que trocam de lugar com os links quando a página entra nos trechos.",
+      "html": "<ol class=\"ds-prog\"><li class=\"on\"><span></span>Encontrado</li><li class=\"on\"><span></span>Entendido</li><li><span></span>Escolhido</li></ol>",
+      "css": ".ds-prog{display:flex;gap:32px;list-style:none;margin:0;padding:0;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:.9375rem;color:#121A30} .ds-prog li{display:flex;align-items:center;gap:10px} .ds-prog span{width:9px;height:9px;border-radius:50%;border:1px solid currentColor;transition:background-color .3s} .ds-prog li.on span{background:#121A30}"
+    },
+    {
+      "name": "Rótulo + título",
+      "kind": "custom",
+      "refersTo": "rotulo",
+      "description": "Abertura de seção: rótulo em Apoio, título 300 apertado, lead em Corpo.",
+      "html": "<div class=\"ds-pilha\"><p class=\"ds-rot\">Ser entendido</p><h2>Quem procura já sabe o que quer.</h2><p class=\"ds-lead\">Texto de apoio em Corpo, até 34em.</p></div>",
+      "css": ".ds-pilha{font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;color:#121A30;background:#FAF9F6;padding:24px} .ds-rot{margin:0;font-size:.9375rem;color:#646978;letter-spacing:.01em} .ds-pilha h2{margin:20px 0 0;font-weight:300;font-size:clamp(2rem,1.25rem + 2.5vw,3.6rem);line-height:1.07;letter-spacing:-.035em;max-width:20ch} .ds-lead{margin:26px 0 0;font-size:clamp(1.125rem,1rem + .42vw,1.375rem);line-height:1.5;color:#2B3245;max-width:34em}"
+    },
+    {
+      "name": "Tela de exemplo (busca)",
+      "kind": "card",
+      "refersTo": "tela",
+      "description": "Interface real em miniatura, flutuando sobre o papel.",
+      "html": "<div class=\"ds-tela\"><div class=\"ds-campo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#121A30\" stroke-width=\"1.4\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/></svg>blefaroplastia perto de mim</div><p class=\"ds-nome\">Clínica de exemplo</p><p class=\"ds-sub\">Oftalmologia · aberto agora</p></div>",
+      "css": ".ds-tela{width:300px;background:#FFFFFF;border:1px solid rgba(18,26,48,.1);border-radius:14px;padding:16px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:.8125rem;line-height:1.4;color:#121A30;box-shadow:0 18px 36px -20px rgba(18,26,48,.35),0 1px 4px rgba(18,26,48,.06)} .ds-campo{display:flex;align-items:center;gap:10px;border:1px solid rgba(18,26,48,.14);border-radius:999px;padding:9px 14px;font-size:.875rem} .ds-nome{margin:12px 0 0;padding-top:12px;border-top:1px solid rgba(18,26,48,.08);font-size:.9375rem;font-weight:500} .ds-sub{margin:2px 0 0;color:#646978;font-size:.75rem}"
+    },
+    {
+      "name": "Passo",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Número fino tabular, título e texto: os 3 passos do diagnóstico.",
+      "html": "<div class=\"ds-passo\"><span class=\"n\">01</span><h3>Aplicação</h3><p>Texto do passo em Corpo, até 26em.</p></div>",
+      "css": ".ds-passo{font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;color:#121A30;border-top:1px solid rgba(18,26,48,.18);padding-top:26px;max-width:320px} .ds-passo .n{font-size:2.75rem;font-weight:300;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums} .ds-passo h3{margin:20px 0 0;font-size:1.3125rem;font-weight:400;letter-spacing:-.01em} .ds-passo p{margin:10px 0 0;color:#2B3245;max-width:26em}"
+    },
+    {
+      "name": "Fio do caminho",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "A assinatura: uma linha única de 1 px pela página, com um nó por seção; o trecho percorrido engrossa para 2 px.",
+      "html": "<div class=\"ds-fio\"><i class=\"ds-fio-linha\"><b></b></i><span class=\"ds-no ds-no-aceso\"></span><span class=\"ds-no\"></span></div>",
+      "css": ".ds-fio{position:relative;height:140px;width:60px;background:#FAF9F6}.ds-fio-linha{position:absolute;left:30px;top:0;bottom:0;width:1px;background:rgba(18,26,48,.4)}.ds-fio-linha b{position:absolute;left:-.5px;top:0;height:55%;width:2px;background:#121A30}.ds-no{position:absolute;left:25px;width:11px;height:11px;border-radius:50%;border:1px solid #121A30;background:#FAF9F6}.ds-no-aceso{top:24px;background:#121A30}.ds-no:not(.ds-no-aceso){top:96px}"
+    }
   ],
-  "motion": [
-   {
-    "name": "rolagem",
-    "value": "Lenis lerp 0.13",
-    "purpose": "Rolagem suave da página inteira."
-   },
-   {
-    "name": "entrada",
-    "value": "GSAP power2.out",
-    "purpose": "Entrada de bloco e de tela."
-   },
-   {
-    "name": "cena",
-    "value": "ScrollTrigger scrub 0.5",
-    "purpose": "Cena atrelada à rolagem (abertura, trechos)."
-   },
-   {
-    "name": "estado",
-    "value": "0.2s–0.4s ease",
-    "purpose": "Hover do botão (0,2 s), troca do topo (0,35 s), ponto que acende (0,3–0,4 s)."
-   },
-   {
-    "name": "contador",
-    "value": "1.4s power2.out",
-    "purpose": "Número que conta ao entrar na tela."
-   },
-   {
-    "name": "menos-movimento",
-    "value": "prefers-reduced-motion: reduce → página parada",
-    "purpose": "Acessibilidade."
-   }
-  ],
-  "breakpoints": [
-   {
-    "name": "sm",
-    "value": "600px"
-   },
-   {
-    "name": "md",
-    "value": "700px"
-   },
-   {
-    "name": "passos",
-    "value": "800px"
-   },
-   {
-    "name": "fio",
-    "value": "900px"
-   },
-   {
-    "name": "lg",
-    "value": "1000px"
-   }
-  ]
- },
- "components": [
-  {
-   "name": "Botão primário",
-   "kind": "button",
-   "refersTo": "button-primary",
-   "description": "O único botão da página: aplicar para o diagnóstico.",
-   "html": "<a class=\"ds-btn\" href=\"#\">Aplique para um diagnóstico <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
-   "css": ".ds-btn{display:inline-flex;align-items:center;gap:14px;background:#121A30;color:#FAF9F6;padding:16px 24px;min-height:48px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:1rem;text-decoration:none;border-radius:0;transition:background-color .2s ease} .ds-btn:hover{background:#22304F} .ds-btn:focus-visible{outline:2px solid #121A30;outline-offset:4px}"
-  },
-  {
-   "name": "Botão do topo",
-   "kind": "button",
-   "refersTo": "button-topo",
-   "description": "A mesma peça, menor, no topo fixo.",
-   "html": "<a class=\"ds-btn-topo\" href=\"#\">Aplique</a>",
-   "css": ".ds-btn-topo{display:inline-flex;align-items:center;background:#121A30;color:#FAF9F6;padding:10px 16px;min-height:44px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:.9375rem;text-decoration:none;transition:background-color .2s ease} .ds-btn-topo:hover{background:#22304F} .ds-btn-topo:focus-visible{outline:2px solid #121A30;outline-offset:4px}"
-  },
-  {
-   "name": "Link do topo",
-   "kind": "nav",
-   "refersTo": "nav-link",
-   "description": "Link de navegação em Corpo, navy no hover.",
-   "html": "<nav class=\"ds-nav\"><a href=\"#\">Como trabalhamos</a><a href=\"#\">Diagnóstico</a></nav>",
-   "css": ".ds-nav{display:flex;gap:32px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif} .ds-nav a{font-size:.9375rem;color:#2B3245;text-decoration:none} .ds-nav a:hover{color:#121A30} .ds-nav a:focus-visible{outline:2px solid #121A30;outline-offset:4px}"
-  },
-  {
-   "name": "Progresso do caminho",
-   "kind": "custom",
-   "refersTo": null,
-   "description": "Os 3 pontos que trocam de lugar com os links quando a página entra nos trechos.",
-   "html": "<ol class=\"ds-prog\"><li class=\"on\"><span></span>Encontrado</li><li class=\"on\"><span></span>Entendido</li><li><span></span>Escolhido</li></ol>",
-   "css": ".ds-prog{display:flex;gap:32px;list-style:none;margin:0;padding:0;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:.9375rem;color:#121A30} .ds-prog li{display:flex;align-items:center;gap:10px} .ds-prog span{width:9px;height:9px;border-radius:50%;border:1px solid currentColor;transition:background-color .3s} .ds-prog li.on span{background:#121A30}"
-  },
-  {
-   "name": "Rótulo + título",
-   "kind": "custom",
-   "refersTo": "rotulo",
-   "description": "Abertura de seção: rótulo em Apoio, título 300 apertado, lead em Corpo.",
-   "html": "<div class=\"ds-pilha\"><p class=\"ds-rot\">Ser entendido</p><h2>Quem procura já sabe o que quer.</h2><p class=\"ds-lead\">Texto de apoio em Corpo, até 34em.</p></div>",
-   "css": ".ds-pilha{font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;color:#121A30;background:#FAF9F6;padding:24px} .ds-rot{margin:0;font-size:.9375rem;color:#646978;letter-spacing:.01em} .ds-pilha h2{margin:20px 0 0;font-weight:300;font-size:clamp(2rem,1.25rem + 2.5vw,3.6rem);line-height:1.07;letter-spacing:-.035em;max-width:20ch} .ds-lead{margin:26px 0 0;font-size:clamp(1.125rem,1rem + .42vw,1.375rem);line-height:1.5;color:#2B3245;max-width:34em}"
-  },
-  {
-   "name": "Tela de exemplo (busca)",
-   "kind": "card",
-   "refersTo": "tela",
-   "description": "Interface real em miniatura, flutuando sobre o papel.",
-   "html": "<div class=\"ds-tela\"><div class=\"ds-campo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#121A30\" stroke-width=\"1.4\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/></svg>blefaroplastia perto de mim</div><p class=\"ds-nome\">Clínica de exemplo</p><p class=\"ds-sub\">Oftalmologia · aberto agora</p></div>",
-   "css": ".ds-tela{width:300px;background:#FFFFFF;border:1px solid rgba(18,26,48,.1);border-radius:14px;padding:16px;font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;font-size:.8125rem;line-height:1.4;color:#121A30;box-shadow:0 18px 36px -20px rgba(18,26,48,.35),0 1px 4px rgba(18,26,48,.06)} .ds-campo{display:flex;align-items:center;gap:10px;border:1px solid rgba(18,26,48,.14);border-radius:999px;padding:9px 14px;font-size:.875rem} .ds-nome{margin:12px 0 0;padding-top:12px;border-top:1px solid rgba(18,26,48,.08);font-size:.9375rem;font-weight:500} .ds-sub{margin:2px 0 0;color:#646978;font-size:.75rem}"
-  },
-  {
-   "name": "Passo",
-   "kind": "custom",
-   "refersTo": null,
-   "description": "Número fino tabular, título e texto: os 3 passos do diagnóstico.",
-   "html": "<div class=\"ds-passo\"><span class=\"n\">01</span><h3>Aplicação</h3><p>Texto do passo em Corpo, até 26em.</p></div>",
-   "css": ".ds-passo{font-family:'Host Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;color:#121A30;border-top:1px solid rgba(18,26,48,.18);padding-top:26px;max-width:320px} .ds-passo .n{font-size:2.75rem;font-weight:300;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums} .ds-passo h3{margin:20px 0 0;font-size:1.3125rem;font-weight:400;letter-spacing:-.01em} .ds-passo p{margin:10px 0 0;color:#2B3245;max-width:26em}"
+  "narrative": {
+    "northStar": "O Caminho Desenhado",
+    "overview": "**Creative North Star: \"O Caminho Desenhado\"**\n\nEste arquivo é o recorte do site para quem desenha tela. A fonte única da identidade da Toka é `Projects/TOKA COMPANY/ ID. VISUAL /DESIGN SYSTEM/design-system.md`, no workspace do Tiago, fora deste repo. Em conflito, vale aquele arquivo. Ele também guarda as regras de vídeo, carrossel e logo, que não estão aqui.\n\nA página é o caminho do paciente até o médico. Um fio navy de 1 px desce pela margem esquerda, numa linha só do topo da página ao símbolo da Toka, e acende um nó em cada seção e em cada trecho: encontrado, entendido, escolhido. Toda tela nova responde a uma pergunta: por onde o caminho passa aqui? A marca é sóbria, requintada e clara. O requinte vem da contenção: papel quase branco, navy fino em Host Grotesk 300, foto real do mundo do médico e nada sobrando. A rolagem conduz: o conteúdo entra em sequência, as cenas seguram enquanto o texto é lido, e com \"menos movimento\" ligado a página fica parada.\n\nA marca não é \"cara de IA\" (creme + serifa + dourado + fio fino + esfera), não é misteriosa (foto escura, preto e branco carregado) e não é catálogo de agência.\n\n**Escopo:** este é o sistema da home v6, no ar em `/` desde 10/nov/2026. Ela agora mora neste repo, em `src/components/inicio-v6/` (porte fiel do HTML de `Workspace/ana/site-home-v6/producao/`, no ar até a troca de produção); as rotas `/` e `/nova` do SPA renderizam esse componente. As rotas do SPA (`/gargalo`, `/aplicacao`, `/habitat`, `/proposta`, `/protocolo` e as outras) ainda usam o sistema de agosto de `src/estilo/ds.js` (creme `#EFEDE6`, dourado `#E0B65A`, EB Garamond, Nunito Sans, Poppins). **Esse sistema é legado:** trabalho novo em qualquer rota já nasce no v6.",
+    "keyCharacteristics": [
+      "Uma cor só no site: o navy. O papel domina, e a foto varia de tamanho.",
+      "Letra fina (300) em título; o corpo fica em 400.",
+      "O caminho desenhado: um fio único de 1 px, nós de 9 a 11 px e o trecho já percorrido em 2 px.",
+      "Escala de cartaz: as afirmações e os dois números da página crescem até a escala de capa, e o resto fica em escala de texto.",
+      "Geometria reta na página; a curva fica para as telas de exemplo.",
+      "Foto real com um tratamento só.",
+      "Movimento conduzido pela rolagem; com `prefers-reduced-motion`, nada se move."
+    ],
+    "rules": [
+      {
+        "name": "The Uma Cor Rule",
+        "body": "O site tem uma cor: o navy. O âmbar `#E9A400` é do vídeo e não entra em página, nem como destaque, nem em botão.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fio Fino Rule",
+        "body": "O fio do caminho tem 1 px e é uma linha só pela página inteira. Só o trecho já percorrido engrossa, para 2 px, e é navy. A leveza vem da espessura.",
+        "section": "colors"
+      },
+      {
+        "name": "The Letra Fina Rule",
+        "body": "Título é 300. Negrito não faz manchete na Toka.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cartaz Rule",
+        "body": "A escala de capa é de uma frase ou de um número por tela, nunca de um parágrafo. Cartaz tem uma tela inteira e muito papel em volta; o corpo do texto fica em escala de leitura.",
+        "section": "typography"
+      },
+      {
+        "name": "The Uma Família Rule",
+        "body": "Só Host Grotesk. Cormorant (erra o acento), EB Garamond, Poppins, Nunito Sans e Playfair são legado. Archivo, Geist, Instrument e Jost são de clientes.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plano Por Padrão Rule",
+        "body": "Botão, seção, foto e topo não têm sombra. Sombra só em tela de exemplo.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Canto Vivo Rule",
+        "body": "Fora das telas de exemplo, nada arredonda.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do use o Papel (#FAF9F6) como fundo e o Navy Tinta (#121A30) como a única cor.",
+      "Do escreva título em Host Grotesk 300, com tracking negativo (−0.035em a −0.04em).",
+      "Do use foto real, clara, de dia e do mundo do médico (foco cirúrgico, jaleco, luva, estetoscópio, recepção, a cadeira diante da mesa), com um tratamento só: −34% de saturação, cor aquecida e sombra levantada.",
+      "Do varie o tamanho da foto de seção para seção. A harmonia vem do que não muda: a grade, a letra e o fio.",
+      "Do ponha texto só na área calma da foto; onde ela não ajuda, véu chapado leve.",
+      "Do use ícone de traço fino (1,3 a 1,4 em viewBox 24), navy e sem círculo em volta.",
+      "Do mantenha o logo horizontal com pelo menos 24 px de altura e área livre igual à altura das letras TOKA. ✅ Resolvido (30/nov/2026): os logos do topo e do rodapé da home v6 passaram de 22 para 24 px.",
+      "Do deixe a página parada com `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't use o âmbar #E9A400 no site. Ele é do vídeo.",
+      "Don't monte o kit \"luxo de IA\": papel creme, serifa, dourado, fio fino e esfera escura.",
+      "Don't use os tokens legados de `src/estilo/ds.js` (creme #EFEDE6, dourado #E0B65A, EB Garamond, Nunito Sans, Poppins) em trabalho novo.",
+      "Don't use cinza frio (#F4F5F7) como fundo.",
+      "Don't ponha degradê sobre foto, foto escura ou preto e branco carregado.",
+      "Don't use foto gerada por IA, 3D de estúdio por IA ou gravura por IA.",
+      "Don't mostre celular com tela em branco, arquitetura genérica, corredor de hospital ou cadeira que não é de consultório.",
+      "Don't use ícone colorido, com volume, brilho, emoji ou 3D.",
+      "Don't ponha sombra em botão, seção ou foto.",
+      "Don't use o PNG do logo #161A22 cru ao lado do navy: recolora para #121A30.",
+      "Don't use fade entre cenas soltas, glow, partícula ou texto que passa rápido demais para ler."
+    ]
   }
- ],
- "narrative": {
-  "northStar": "O Caminho Desenhado",
-  "overview": "**Creative North Star: \"O Caminho Desenhado\"**\n\nEste arquivo é o recorte do site para quem desenha tela. A fonte única da identidade da Toka é `Projects/TOKA COMPANY/ ID. VISUAL /DESIGN SYSTEM/design-system.md`, no workspace do Tiago, fora deste repo. Em conflito, vale aquele arquivo. Ele também guarda as regras de vídeo, carrossel e logo, que não estão aqui.\n\nA página é o caminho do paciente até o médico. Um fio navy de 1 px desce pela margem esquerda (a partir de 900 px) e acende um ponto em cada trecho: encontrado, entendido, escolhido. Toda tela nova responde a uma pergunta: por onde o caminho passa aqui? A marca é sóbria, requintada e clara. O requinte vem da contenção: papel quase branco, navy fino em Host Grotesk 300, foto real do mundo do médico e nada sobrando. A rolagem conduz: o conteúdo entra em sequência, as cenas seguram enquanto o texto é lido, e com \"menos movimento\" ligado a página fica parada.\n\nA marca não é \"cara de IA\" (creme + serifa + dourado + fio fino + esfera), não é misteriosa (foto escura, preto e branco carregado) e não é catálogo de agência.\n\n**Escopo:** este é o sistema da home v6, no ar em `/` desde 10/nov/2026. A fonte dela está fora deste repo (`Workspace/ana/site-home-v6/producao/`), e falta portá-la para `src/components/inicio-v6/`. As rotas do SPA (`/gargalo`, `/aplicacao`, `/habitat`, `/proposta`, `/protocolo` e as outras) ainda usam o sistema de agosto de `src/estilo/ds.js` (creme `#EFEDE6`, dourado `#E0B65A`, EB Garamond, Nunito Sans, Poppins). **Esse sistema é legado:** trabalho novo em qualquer rota já nasce no v6.",
-  "keyCharacteristics": [
-   "Uma cor só no site: o navy. O papel domina, e a foto varia de tamanho.",
-   "Letra fina (300) em título; o corpo fica em 400.",
-   "O caminho desenhado: um fio de 1 px e pontos de 9 a 11 px.",
-   "Geometria reta na página; a curva fica para as telas de exemplo.",
-   "Foto real com um tratamento só.",
-   "Movimento conduzido pela rolagem; com `prefers-reduced-motion`, nada se move."
-  ],
-  "rules": [
-   {
-    "name": "The Uma Cor Rule",
-    "body": "O site tem uma cor: o navy. O âmbar `#E9A400` é do vídeo e não entra em página, nem como destaque, nem em botão.",
-    "section": "colors"
-   },
-   {
-    "name": "The Fio Fino Rule",
-    "body": "O fio do caminho tem 1 px e não engrossa. A leveza vem da espessura.",
-    "section": "colors"
-   },
-   {
-    "name": "The Letra Fina Rule",
-    "body": "Título é 300. Negrito não faz manchete na Toka.",
-    "section": "typography"
-   },
-   {
-    "name": "The Uma Família Rule",
-    "body": "Só Host Grotesk. Cormorant (erra o acento), EB Garamond, Poppins, Nunito Sans e Playfair são legado. Archivo, Geist, Instrument e Jost são de clientes.",
-    "section": "typography"
-   },
-   {
-    "name": "The Plano Por Padrão Rule",
-    "body": "Botão, seção, foto e topo não têm sombra. Sombra só em tela de exemplo.",
-    "section": "elevation"
-   },
-   {
-    "name": "The Canto Vivo Rule",
-    "body": "Fora das telas de exemplo, nada arredonda.",
-    "section": "shapes"
-   }
-  ],
-  "dos": [
-   "**Do** use o Papel (#FAF9F6) como fundo e o Navy Tinta (#121A30) como a única cor.",
-   "**Do** escreva título em Host Grotesk 300, com tracking negativo (−0.035em a −0.04em).",
-   "**Do** use foto real, clara, de dia e do mundo do médico (foco cirúrgico, jaleco, luva, estetoscópio, recepção, a cadeira diante da mesa), com um tratamento só: −34% de saturação, cor aquecida e sombra levantada.",
-   "**Do** varie o tamanho da foto de seção para seção. A harmonia vem do que não muda: a grade, a letra e o fio.",
-   "**Do** ponha texto só na área calma da foto; onde ela não ajuda, véu chapado leve.",
-   "**Do** use ícone de traço fino (1,3 a 1,4 em viewBox 24), navy e sem círculo em volta.",
-   "**Do** mantenha o logo horizontal com pelo menos 24 px de altura e área livre igual à altura das letras TOKA. ⏳ A home v6 usa 22 px hoje, abaixo do mínimo.",
-   "**Do** deixe a página parada com `prefers-reduced-motion`."
-  ],
-  "donts": [
-   "**Don't** use o âmbar #E9A400 no site. Ele é do vídeo.",
-   "**Don't** monte o kit \"luxo de IA\": papel creme, serifa, dourado, fio fino e esfera escura.",
-   "**Don't** use os tokens legados de `src/estilo/ds.js` (creme #EFEDE6, dourado #E0B65A, EB Garamond, Nunito Sans, Poppins) em trabalho novo.",
-   "**Don't** use cinza frio (#F4F5F7) como fundo.",
-   "**Don't** ponha degradê sobre foto, foto escura ou preto e branco carregado.",
-   "**Don't** use foto gerada por IA, 3D de estúdio por IA ou gravura por IA.",
-   "**Don't** mostre celular com tela em branco, arquitetura genérica, corredor de hospital ou cadeira que não é de consultório.",
-   "**Don't** use ícone colorido, com volume, brilho, emoji ou 3D.",
-   "**Don't** ponha sombra em botão, seção ou foto.",
-   "**Don't** use o PNG do logo #161A22 cru ao lado do navy: recolora para #121A30.",
-   "**Don't** use fade entre cenas soltas, glow, partícula ou texto que passa rápido demais para ler."
-  ]
- }
 }

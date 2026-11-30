@@ -35,7 +35,7 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
       </section>
 
       {/* 2 · O Brasil hoje */}
-      <section className="bloco rail" id="brasil"><div className="in"><div className="col">
+      <section className="bloco rail tela" id="brasil"><div className="in"><i className="no" aria-hidden="true" /><div className="col">
         <div className="pilha"><p className="rotulo">O Brasil hoje</p><h2>O paciente de hoje pesquisa na internet e conversa pelo WhatsApp.</h2></div>
         <div className="numeros">
           <div className="num"><strong data-conta="52">52%</strong><p>dos brasileiros que usam internet pesquisaram sobre saúde nos últimos 3 meses.</p></div>
@@ -45,7 +45,7 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
       </div></div></section>
 
       {/* 3 · Por que o caminho importa */}
-      <section className="bloco rail intro" id="caminho"><div className="in"><div className="col pilha">
+      <section className="bloco rail intro tela" id="caminho"><div className="in"><i className="no" aria-hidden="true" /><div className="col pilha">
         <p className="rotulo">Por que o caminho importa</p>
         <h2>O paciente marca com quem ele consegue encontrar e entender.</h2>
         <p className="lead">Ele não tem como avaliar a técnica. Por isso o caminho até você precisa estar impecável, e ele tem três trechos.</p>
@@ -183,14 +183,14 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
       </section>
 
       {/* Fecho dos trechos */}
-      <section className="bloco rail fecho" aria-label="Os três trechos juntos"><div className="in"><div className="col">
+      <section className="bloco rail fecho tela" aria-label="Os três trechos juntos"><div className="in"><i className="no" aria-hidden="true" /><div className="col">
         <h2 className="grande">Se um trecho falha, os outros não salvam.</h2>
         <ol className="mapa" aria-hidden="true"><i className="mapa-linha"></i><li><span></span>Encontrado</li><li><span></span>Entendido</li><li><span></span>Escolhido</li></ol>
       </div></div></section>
 
       {/* 5 · Como trabalhamos */}
       <figure className="sangria como-foto"><img src="/inicio/m/como-2400.webp" srcSet="/inicio/m/como-1200.webp 1200w, /inicio/m/como-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Equipe trabalhando numa mesa clara, com notebook e caderno" loading="lazy" /></figure>
-      <section className="bloco rail" id="como"><div className="in"><div className="col">
+      <section className="bloco rail" id="como"><div className="in"><i className="no" aria-hidden="true" /><div className="col">
         <div className="pilha"><p className="rotulo">Como trabalhamos</p><h2 className="grande">Não é curso nem mentoria. A Toka faz.</h2></div>
         <div className="duas">
           <p className="lead">Você não vira marqueteiro nem corre atrás de fornecedor. A consulta é com você, e o caminho até ela é com a gente.</p>
@@ -199,7 +199,7 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
       </div></div></section>
 
       {/* 6 · Acesso e promessa */}
-      <section className="bloco rail acesso" id="acesso"><div className="in"><div className="col"><div className="grade">
+      <section className="bloco rail acesso" id="acesso"><div className="in"><i className="no" aria-hidden="true" /><div className="col"><div className="grade">
         <figure className="quadro"><img src="/inicio/img/quadro-esteto-900.webp" srcSet="/inicio/img/quadro-esteto-600.webp 600w, /inicio/img/quadro-esteto-900.webp 900w" sizes="360px" width="900" height="1125" alt="Estetoscópio sobre um fundo claro" loading="lazy" /></figure>
         <div className="pilha">
           <p className="rotulo">Quem entra</p>
@@ -210,7 +210,7 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
       </div></div></div></section>
 
       {/* 7 · Diagnóstico */}
-      <section className="bloco rail" id="diagnostico"><div className="in"><div className="col">
+      <section className="bloco rail" id="diagnostico"><div className="in"><i className="no" aria-hidden="true" /><div className="col">
         <div className="pilha"><p className="rotulo">Como começa</p><h2>Comece pelo diagnóstico.</h2><p className="lead">Nenhum passo exige que você decida hoje se vai trabalhar com a gente.</p></div>
         <ol className="passos"><i className="passos-linha" aria-hidden="true"></i>
           <li><span className="n">1</span><h3>Aplique</h3><p>Você responde a algumas perguntas sobre a sua clínica, num formato de conversa. Leva poucos minutos.</p></li>
@@ -221,13 +221,15 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
 
       {/* 8 · Convite */}
       <figure className="sangria convite-foto"><video src="/inicio/m/convite.mp4" poster="/inicio/m/convite.jpg" autoPlay={!reduz} muted loop playsInline preload={reduz ? "none" : "metadata"} width="1600" height="900" aria-label="Consultório claro, paciente de costas conversando com a médica"></video></figure>
-      <section className="bloco rail convite" id="convite"><div className="in"><div className="col pilha">
+      <section className="bloco rail convite" id="convite"><div className="in"><i className="no" aria-hidden="true" /><div className="col pilha">
         <p className="rotulo">Próximo passo</p>
         <h2 className="grande">Quer um caminho impecável do paciente até você?</h2>
         <p className="lead">A aplicação é uma conversa de alguns minutos. Se houver encaixe, a gente segue com você pelo WhatsApp.</p>
         <div className="acoes"><a className="botao" href={aplicar} onClick={cliqueAplicar}>Aplique para um diagnóstico <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg></a></div>
-        <img className="fim" src="/inicio/img/simbolo-navy.png" alt="Símbolo da Toka, fim do caminho" width="30" height="29" />
+        <img className="fim" src="/inicio/img/simbolo-navy.png" alt="Símbolo da Toka, fim do caminho" width="44" height="43" />
       </div></div></section>
+      {/* O fio do caminho: uma linha só pela página inteira; o trecho aceso acompanha a leitura. */}
+      <i className="fio" aria-hidden="true"><b className="fio-on" /></i>
     </main>
 
     <footer className="rodape"><div className="in"><div className="col">
