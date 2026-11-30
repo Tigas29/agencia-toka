@@ -17,9 +17,10 @@ let ultimaVisualizacao = 0;
  */
 export default function InicioV6() {
   const raiz = useRef(null);
-  // As UTMs seguem para o /gargalo, como no HTML de produção.
-  const aplicar = "/gargalo" + window.location.search;
-  const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Esta render não lê `window`: ela roda também no pré-render (scripts/prerender.mjs) e tem de sair
+  // igual no servidor e no cliente. As UTMs no /gargalo e o "menos movimento" entram no useLayoutEffect.
+  const aplicar = "/gargalo";
+  const reduz = false;
   const cliqueAplicar = () => track("home_aplicar", { content_name: "home-diagnostico" }, false);
 
   useLayoutEffect(() => {
@@ -30,6 +31,9 @@ export default function InicioV6() {
     const antes = [html.backgroundColor, body.backgroundColor];
     html.backgroundColor = PAPEL;
     body.backgroundColor = PAPEL;
+    // As UTMs seguem para o /gargalo, como no HTML de produção (mexe só no href, sem re-render).
+    const busca = window.location.search;
+    if (busca) raiz.current.querySelectorAll('a[href="/gargalo"]').forEach((a) => a.setAttribute("href", "/gargalo" + busca));
     const limpa = montaMovimento(raiz.current);
     return () => {
       limpa();
