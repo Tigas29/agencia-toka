@@ -230,7 +230,7 @@ A página é reta: botão de canto vivo (0), divisor de 1 px e foto sem arredond
 - Rolagem suave com Lenis (`lerp 0.13`) e animação com GSAP + ScrollTrigger.
 - Entradas em `power2.out`; cenas atreladas à rolagem com `scrub 0.5`.
 - Transições de estado entre 0,2 e 0,4 s. Contador de número em 1,4 s.
-- Com `prefers-reduced-motion`, a página fica parada.
+- Com `prefers-reduced-motion`, a página fica parada, e os vídeos (abertura, trecho 3, convite) não tocam: ficam no pôster.
 - A linguagem de motion de vídeo (molas, condutor âmbar, ritmo de 124 BPM) está na seção 8 do design system oficial e não se aplica ao site sem adaptação.
 
 ## Do's and Don'ts
@@ -242,7 +242,7 @@ A página é reta: botão de canto vivo (0), divisor de 1 px e foto sem arredond
 - **Do** varie o tamanho da foto de seção para seção. A harmonia vem do que não muda: a grade, a letra e o fio.
 - **Do** ponha texto só na área calma da foto; onde ela não ajuda, véu chapado leve.
 - **Do** use ícone de traço fino (1,3 a 1,4 em viewBox 24), navy e sem círculo em volta.
-- **Do** mantenha o logo horizontal com pelo menos 24 px de altura e área livre igual à altura das letras TOKA. ✅ Resolvido no porte (30/nov/2026): o logo do topo da home v6 passou de 22 para 24 px. ⏳ O logo do rodapé segue em 22 px (decisão do Tiago).
+- **Do** mantenha o logo horizontal com pelo menos 24 px de altura e área livre igual à altura das letras TOKA. ✅ Resolvido (30/nov/2026): os logos do topo e do rodapé da home v6 passaram de 22 para 24 px.
 - **Do** deixe a página parada com `prefers-reduced-motion`.
 
 ### Don't:

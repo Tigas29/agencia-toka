@@ -17,6 +17,7 @@ export default function InicioV6() {
   const raiz = useRef(null);
   // As UTMs seguem para o /gargalo, como no HTML de produção.
   const aplicar = "/gargalo" + window.location.search;
+  const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const cliqueAplicar = () => track("home_aplicar", { content_name: "home-diagnostico" }, false);
 
   useLayoutEffect(() => {
@@ -44,7 +45,7 @@ export default function InicioV6() {
 
   return (
     <div className="iv6" ref={raiz}>
-      <Marcacao aplicar={aplicar} cliqueAplicar={cliqueAplicar} />
+      <Marcacao aplicar={aplicar} cliqueAplicar={cliqueAplicar} reduz={reduz} />
     </div>
   );
 }

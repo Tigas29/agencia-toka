@@ -29,11 +29,29 @@ export function montaMovimento(raiz) {
       li.classList.toggle("agora", k === i);
     });
   const noCaminho = (sim) => topo.classList.toggle("no-caminho", !!sim);
-  const tocaVideos = () =>
+  // Vídeos: com "menos movimento" ficam parados no pôster; sem ele, tocam sozinhos.
+  // A única chamada de play() da página está aqui, e só roda sem a preferência.
+  const mqReduz = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const preloadOriginal = new Map(qa("video").map((v) => [v, v.closest(".abre") ? "auto" : "metadata"]));
+  const ajustaVideos = () => {
     qa("video").forEach((v) => {
-      const p = v.play();
-      if (p && p.catch) p.catch(() => {});
+      if (mqReduz.matches) {
+        v.removeAttribute("autoplay");
+        v.autoplay = false;
+        v.pause();
+        // preload "none" + load() devolve o elemento ao estado de pôster, sem frame decodificado
+        if (v.preload !== "none") { v.preload = "none"; v.load(); }
+      } else {
+        v.setAttribute("autoplay", "");
+        v.preload = preloadOriginal.get(v) || "metadata";
+        const p = v.play();
+        if (p && p.catch) p.catch(() => {});
+      }
     });
+  };
+  const aoMudarPreferencia = () => ajustaVideos();
+  mqReduz.addEventListener("change", aoMudarPreferencia);
+  limpezas.push(() => mqReduz.removeEventListener("change", aoMudarPreferencia));
 
   // Âncoras: a rolagem suave sabe onde cada seção caiu depois das cenas presas.
   const aoClicar = (e) => {
@@ -53,10 +71,8 @@ export function montaMovimento(raiz) {
     while (limpezas.length) limpezas.pop()();
   };
 
-  if (reduz) {
-    tocaVideos();
-    return limpa;
-  }
+  ajustaVideos();
+  if (reduz) return limpa;
 
   gsap.registerPlugin(ScrollTrigger);
   lenis = new Lenis({ lerp: 0.13, wheelMultiplier: 1.1 });
@@ -81,8 +97,6 @@ export function montaMovimento(raiz) {
 
   let mm = null;
   const ctx = gsap.context(() => {
-    tocaVideos();
-
     // Números que recontam ao aparecer (o valor final já está no HTML).
     qa("[data-conta]").forEach((el) => {
       const fim = +el.getAttribute("data-conta");

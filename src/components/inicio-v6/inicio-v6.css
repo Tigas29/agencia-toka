@@ -78,9 +78,8 @@ html.lenis, html.lenis body { height: auto; }
 .iv6 .topo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: var(--papel); border-bottom: 1px solid var(--linha); }
 .iv6 .topo .in { height: var(--topo); }
 .iv6 .topo .col { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.iv6 .marca img { height: 22px; width: auto; }
-/* Única mudança do porte: o logo do topo sobe de 22 para 24 px (mínimo do design system). O do rodapé fica em 22. */
-.iv6 .topo .marca img { height: 24px; }
+/* Logo do topo e do rodapé em 24 px, o mínimo do design system (era 22 px no HTML estático). */
+.iv6 .marca img { height: 24px; width: auto; }
 .iv6 .topo .meio { position: relative; display: none; flex: 1; justify-content: center; }
 @media (min-width: 1000px) {
   .iv6 .topo .meio { display: flex; }
@@ -313,4 +312,11 @@ html.lenis, html.lenis body { height: auto; }
   .iv6 .ui-cursor { animation: none; }
   /* acrescentado no porte: a seta "Ferramentas deste trecho" também para (era a única animação infinita que sobrava) */
   .iv6 .a-md .telas-rot span { animation: none; }
+}
+
+/* Área de toque de 44 px (WCAG 2.5.8 / 2.5.5) sem mexer no desenho: um pseudo-elemento
+   transparente estende a área clicável na vertical; a caixa visível não muda. */
+.iv6 .ligacao, .iv6 .topo nav a, .iv6 .rodape li a { position: relative; }
+.iv6 .ligacao::after, .iv6 .topo nav a::after, .iv6 .rodape li a::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 46px; transform: translateY(-50%);
 }

@@ -2,8 +2,11 @@ import { memo } from "react";
 
 /* Marcação da home v6, igual ao HTML estático de produção (mesmo texto, mesmas
    classes). Sem estado: o movimento (movimento.js) mexe só em classes e estilos
-   inline por fora do React, então esta árvore nunca re-renderiza. */
-function Marcacao({ aplicar, cliqueAplicar }) {
+   inline por fora do React, então esta árvore nunca re-renderiza.
+   Com "menos movimento" ligado (`reduz`), os vídeos nascem sem autoplay e sem
+   preload: ficam no pôster. A troca da preferência com a página aberta é do
+   movimento.js. */
+function Marcacao({ aplicar, cliqueAplicar, reduz }) {
   return (
     <>
     <header className="topo" id="topo">
@@ -20,7 +23,7 @@ function Marcacao({ aplicar, cliqueAplicar }) {
     <main>
       {/* 1 · Abertura */}
       <section className="abre">
-        <div className="media"><video src="/inicio/m/abertura.mp4" poster="/inicio/m/abertura.jpg" autoPlay muted loop playsInline preload="auto" width="1280" height="720" aria-label="Vídeo de abertura: uma cirurgia em andamento"></video></div>
+        <div className="media"><video src="/inicio/m/abertura.mp4" poster="/inicio/m/abertura.jpg" autoPlay={!reduz} muted loop playsInline preload={reduz ? "none" : "auto"} width="1280" height="720" aria-label="Vídeo de abertura: uma cirurgia em andamento"></video></div>
         <div className="texto"><div className="in"><div className="col pilha">
           <h1>A Toka é a assessoria do caminho do paciente até você.</h1>
           <p className="lead">Você já tem um contador para os impostos e um advogado para os contratos. A gente cuida de como o paciente te encontra e de como a sua clínica atende e fecha.</p>
@@ -142,7 +145,7 @@ function Marcacao({ aplicar, cliqueAplicar }) {
                 <ul className="lista"><li>Atendimento e automação com IA</li><li>Processo comercial e metas</li><li>Script e treinamento para secretária</li><li>Treinamento comercial</li><li>Criação e organização do CRM de pacientes</li><li>Gestão da clínica</li><li>Inteligência comercial</li><li>Painéis de dados até a cirurgia</li><li>Otimização de campanha</li></ul>
               </div>
               <div className="a-md">
-                <figure className="foto"><video src="/inicio/m/escolhido.mp4" poster="/inicio/m/escolhido.jpg" autoPlay muted loop playsInline preload="metadata" width="1280" height="720" aria-label="Mãos digitando uma mensagem no celular"></video></figure>
+                <figure className="foto"><video src="/inicio/m/escolhido.mp4" poster="/inicio/m/escolhido.jpg" autoPlay={!reduz} muted loop playsInline preload={reduz ? "none" : "metadata"} width="1280" height="720" aria-label="Mãos digitando uma mensagem no celular"></video></figure>
                 <p className="aviso">Telas de exemplo, com dados fictícios</p>
                 <p className="telas-rot" aria-hidden="true">Ferramentas deste trecho <span>→</span></p>
                 <div className="telas">
@@ -217,7 +220,7 @@ function Marcacao({ aplicar, cliqueAplicar }) {
       </div></div></section>
 
       {/* 8 · Convite */}
-      <figure className="sangria convite-foto"><video src="/inicio/m/convite.mp4" poster="/inicio/m/convite.jpg" autoPlay muted loop playsInline preload="metadata" width="1600" height="900" aria-label="Consultório claro, paciente de costas conversando com a médica"></video></figure>
+      <figure className="sangria convite-foto"><video src="/inicio/m/convite.mp4" poster="/inicio/m/convite.jpg" autoPlay={!reduz} muted loop playsInline preload={reduz ? "none" : "metadata"} width="1600" height="900" aria-label="Consultório claro, paciente de costas conversando com a médica"></video></figure>
       <section className="bloco rail convite" id="convite"><div className="in"><div className="col pilha">
         <p className="rotulo">Próximo passo</p>
         <h2 className="grande">Quer um caminho impecável do paciente até você?</h2>
@@ -229,7 +232,7 @@ function Marcacao({ aplicar, cliqueAplicar }) {
 
     <footer className="rodape"><div className="in"><div className="col">
       <div>
-        <div><a className="marca" href="#" data-ir="topo" aria-label="Toka, início"><img src="/inicio/img/logo-tinta.png" alt="Toka" width="68" height="22" /></a><p className="assina">Toka · Assessoria do caminho do paciente</p></div>
+        <div><a className="marca" href="#" data-ir="topo" aria-label="Toka, início"><img src="/inicio/img/logo-tinta.png" alt="Toka" width="74" height="24" /></a><p className="assina">Toka · Assessoria do caminho do paciente</p></div>
         <ul>
           <li><span>WhatsApp</span><a href="https://api.whatsapp.com/send/?phone=5511996865057&text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Toka%20e%20quero%20diagnosticar%20a%20minha%20opera%C3%A7%C3%A3o." target="_blank" rel="noopener">+55 11 99686-5057</a></li>
           <li><span>E-mail</span><span className="valor">mkt@tokacompany.com.br</span></li>
