@@ -2,7 +2,6 @@ import { lazy, Suspense } from "react";
 import { Routes, Route } from "react-router-dom";
 import Loading from "./components/GLOBAL/loading/index";
 
-const Home = lazy(() => import("./pages/home/index"));
 const Wpp = lazy(() => import("./pages/wpp/index"));
 const ClientForm = lazy(() => import("./pages/clientForm/index"));
 const QuizForm = lazy(() => import("./pages/quizForm/index"));
@@ -20,6 +19,11 @@ const Termos = lazy(() => import("./pages/termos/index"));
 /* Home v2: a mesma casa na fundação de marca nova, no ar em paralelo com
    a de `/` para as duas poderem ser lidas lado a lado antes da troca. */
 const HomeV2 = lazy(() => import("./pages/home-v2/index"));
+
+/* Home v6 ("O Caminho Desenhado"): a mesma página que está no ar em `/` e `/nova`
+   como HTML estático, agora dentro do SPA. A home antiga (`pages/home`) fica no
+   código, desligada da rota. */
+const HomeV6 = lazy(() => import("./pages/inicio-v6/index"));
 
 export function Router() {
   return (
@@ -39,7 +43,8 @@ export function Router() {
         <Route path="/privacidade" element={<Privacidade />} />
         <Route path="/termos" element={<Termos />} />
         <Route path="/v2" element={<HomeV2 />} />
-        <Route path="/" element={<Home />} />
+        <Route path="/nova" element={<HomeV6 />} />
+        <Route path="/" element={<HomeV6 />} />
       </Routes>
     </Suspense>
   );
