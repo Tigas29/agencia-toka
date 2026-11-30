@@ -33,6 +33,7 @@ export default function InicioV6() {
     const limpa = montaMovimento(raiz.current);
     return () => {
       limpa();
+      document.documentElement.classList.remove("iv6-cedo"); // posta no <head> do index.html
       html.backgroundColor = antes[0];
       body.backgroundColor = antes[1];
     };

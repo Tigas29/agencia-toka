@@ -47,10 +47,23 @@
          flash aparecia justo na frente da cortina de marca. O
          `reset.css` carrega depois e continua mandando no `body` das
          páginas antigas. -->
+    <!-- Só a home (/ e /nova) abre no papel da home v6 (#FAF9F6). O script é
+         síncrono e roda antes da primeira pintura; as outras rotas seguem no
+         creme. A home v6 tira a classe ao desmontar (inicio-v6/index.jsx). -->
+    <script>
+      (function () {
+        var p = location.pathname.replace(/\/+$/, "") || "/";
+        if (p === "/" || p === "/nova") document.documentElement.classList.add("iv6-cedo");
+      })();
+    </script>
     <style>
       html,
       body {
         background-color: #efede6;
+      }
+      html.iv6-cedo,
+      html.iv6-cedo body {
+        background-color: #faf9f6;
       }
     </style>
 
