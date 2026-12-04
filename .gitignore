@@ -26,3 +26,4 @@ dist-ssr
 
 # Estado do gate da design-taste-frontend
 .taste-skill/
+api/_orbita-chave.json

@@ -1,3 +1,5 @@
+import { aoConsentir } from "../cookies/consentimento";
+
 /**
  * Link do checkout e rastreio da /protocolo/:nicho.
  *
@@ -59,6 +61,11 @@ export function cliqueComprar(nicho, origem) {
 const CLARITY_ID = "yqj8anl35r";
 
 export function iniciarClarity(nicho, pagina = "protocolo") {
+  // Clarity é medição: só depois de "Aceitar" (agora, ou assim que o visitante aceitar).
+  aoConsentir(() => iniciarClarityConsentido(nicho, pagina));
+}
+
+function iniciarClarityConsentido(nicho, pagina) {
   try {
     if (typeof window.clarity !== "function") {
       (function (c, l, a, r, i) {

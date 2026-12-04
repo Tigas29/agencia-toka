@@ -1,249 +1,157 @@
-import { useEffect } from "react";
-import styled from "styled-components";
-import { H1, Inner, Media, Page, Tokens, Topo, numerais } from "../../estilo/ds";
-import logo from "../../assets/logo.svg";
-import { EMAIL } from "../inicio/contato";
+import { useEffect, useLayoutEffect } from "react";
+import "../inicio-v6/inicio-v6.css";
+import "./legal.css";
+import Rodape from "../inicio-v6/Rodape";
+import textos from "./textos.json";
+import { PAGINAS_LEGAIS } from "./meta";
 
 /**
- * Política de Privacidade e Termos de Uso.
- *
- * Nasceram em 14/out/2026 porque o Google só publica o app OAuth da API
- * do Google Ads (projeto "Toka Google Ads") com links de privacidade e
- * termos no domínio da Toka. O texto descreve o que o site faz hoje:
- * formulário que vai para o CRM, GTM + Pixel da Meta + Clarity, checkout
- * da Hubla. Se uma dessas peças mudar, o texto muda junto.
+ * Páginas legais: /privacidade, /termos, /exclusao-de-dados.
+ * O texto é do Téo (03/dez/2026): `fonte/*.md` → `scripts/politicas.mjs` → `textos.json`. Para mudar uma
+ * palavra, mude o .md e rode o script; nada de texto escrito aqui. PT primeiro e, logo abaixo, a versão em
+ * inglês (#english, lang="en"). Mesmo mundo da home v6 (papel, navy, Host Grotesk 300, o fio), em modo leitura.
  */
 
-const POLITICA_GOOGLE = "https://developers.google.com/terms/api-services-user-data-policy";
-const PERMISSOES_GOOGLE = "https://myaccount.google.com/permissions";
+const LINKS = [
+  ["privacidade", "Privacidade"],
+  ["termos", "Termos"],
+  ["exclusao-de-dados", "Exclusão de dados"],
+];
+const PAPEL = "#FAF9F6";
 
-const Corpo = styled.main`
-  padding: 40px 0 140px;
+function Inline({ itens }) {
+  return itens.map((it, i) => {
+    if (typeof it === "string") return it;
+    if (it.br) return <br key={i} />;
+    if (it.b) return <strong key={i}>{it.b}</strong>;
+    if (it.ph) return <mark key={i} className="ph">[{it.ph}]</mark>;
+    const externo = /^https?:/.test(it.href);
+    return (
+      <a key={i} href={it.href} {...(externo ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+        {it.a}
+      </a>
+    );
+  });
+}
 
-  ${Media.PhoneLarge} {
-    padding: 16px 0 90px;
-  }
-`;
-
-const Coluna = styled.article`
-  max-width: 680px;
-
-  h2 {
-    font-family: "EB Garamond", Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(1.5rem, 2.6vw, 1.9rem);
-    line-height: 1.15;
-    color: var(--tinta);
-    margin: 56px 0 14px;
-  }
-
-  p {
-    margin: 0 0 16px;
-    color: var(--tinta-corpo);
-  }
-
-  a {
-    color: var(--acento);
-    text-underline-offset: 3px;
-  }
-`;
-
-const Data = styled.p`
-  font-family: "Poppins", sans-serif;
-  font-size: 0.68rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--tinta-fraca) !important;
-  margin: 22px 0 40px !important;
-  ${numerais};
-`;
-
-const Rodape = styled.p`
-  margin-top: 64px !important;
-  padding-top: 24px;
-  border-top: 1px solid var(--linha);
-  font-size: 0.92rem;
-`;
-
-const Email = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
-
-function Privacidade() {
+function Bloco({ b }) {
+  if (b.t === "p") return <p><Inline itens={b.itens} /></p>;
+  if (b.t === "sub") return <h4>{b.texto}</h4>;
+  if (b.t === "lista")
+    return <ul>{b.itens.map((it, i) => <li key={i}><Inline itens={it} /></li>)}</ul>;
   return (
-    <>
-      <p>
-        Esta página explica quais dados a Toka Company recebe quando você usa o site
-        tokacompany.com.br, o que fazemos com eles e como pedir que sejam apagados. Ela vale
-        também para as ferramentas da Toka que se conectam a contas do Google.
-      </p>
-
-      <h2>O que você nos manda</h2>
-      <p>
-        Quando você preenche um formulário no site, recebemos o que escreveu: nome, telefone ou
-        WhatsApp, e-mail, especialidade, cidade e as respostas às perguntas do formulário. Junto
-        chega a origem da visita (os parâmetros utm, gclid e fbclid do link em que você clicou),
-        que mostra de qual anúncio ou página você veio.
-      </p>
-
-      <h2>O que o site registra sozinho</h2>
-      <p>
-        O site usa o Google Tag Manager, o Pixel da Meta e o Microsoft Clarity. Eles registram as
-        páginas vistas, os cliques e o caminho da visita, e usam cookies para isso. O Clarity
-        grava a navegação sem identificar quem você é; é assim que vemos em que ponto uma página
-        confunde quem lê. Você pode bloquear esses cookies no navegador, e o site continua
-        funcionando.
-      </p>
-
-      <h2>Para que usamos</h2>
-      <p>
-        Para falar com você sobre o que pediu no formulário, para saber quais anúncios trazem
-        contatos e para melhorar as páginas. Os contatos ficam no CRM da Toka, o sistema em que
-        organizamos as conversas comerciais. A Toka não vende nem aluga dados a ninguém.
-      </p>
-
-      <h2>Pagamentos</h2>
-      <p>
-        As compras feitas pelo site são processadas pela Hubla, na página de checkout dela. A Toka
-        não recebe nem guarda número de cartão. O que você informa no pagamento segue a política
-        de privacidade da Hubla.
-      </p>
-
-      <h2>Dados de contas do Google (API do Google Ads)</h2>
-      <p>
-        A Toka administra contas de anúncio no Google para clientes e usa a API do Google Ads para
-        ler os números dessas contas: investimento, cliques, impressões e conversões por campanha.
-        Também devolve ao Google, sem nome, telefone ou e-mail, o código do clique de quem virou
-        conversa, agendamento ou comparecimento, para o anúncio aprender com o resultado real.
-        Isso vale apenas para as contas que a pessoa autorizou na tela de permissão do Google e
-        serve para montar relatórios e painéis para o próprio dono da conta e melhorar os anúncios
-        dele. Esses dados não são vendidos nem usados para qualquer outro fim.
-      </p>
-      <p>
-        O uso e a transferência, pela Toka, de informações recebidas das APIs do Google seguem a{" "}
-        <a href={POLITICA_GOOGLE} target="_blank" rel="noreferrer">
-          Política de Dados do Usuário dos Serviços de API do Google
-        </a>
-        , incluindo os requisitos de Uso Limitado.
-      </p>
-      <p>
-        Quem autorizou pode tirar o acesso quando quiser, em{" "}
-        <a href={PERMISSOES_GOOGLE} target="_blank" rel="noreferrer">
-          myaccount.google.com/permissions
-        </a>
-        .
-      </p>
-
-      <h2>Por quanto tempo guardamos</h2>
-      <p>
-        Enquanto existir a conversa comercial ou o contrato, ou enquanto o dado for necessário
-        para o que está descrito aqui. Se você pedir, apagamos antes.
-      </p>
-
-      <h2>Seus direitos</h2>
-      <p>
-        A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante que você pode saber quais dados
-        temos sobre você, corrigir, pedir que sejam apagados e saber com quem foram compartilhados.
-        Para qualquer um desses pedidos, escreva para <Email />.
-      </p>
-
-      <h2>Mudanças</h2>
-      <p>Quando esta política mudar, a data no topo muda junto.</p>
-    </>
+    <div className="tabela" role="region" tabIndex={0} aria-label="Tabela">
+      <table>
+        <thead><tr>{b.cab.map((c, i) => <th key={i} scope="col"><Inline itens={c} /></th>)}</tr></thead>
+        <tbody>{b.linhas.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}><Inline itens={c} /></td>)}</tr>)}</tbody>
+      </table>
+    </div>
   );
 }
 
-function Termos() {
+function Documento({ d, en, tipo }) {
+  const pre = en ? "en-" : "";
+  const T = en ? "h2" : "h1";
+  const S = en ? "h3" : "h2";
+  const indice = d.secoes.map((s) => (
+    <li key={s.id}><a href={`#${pre}${s.id}`}>{s.titulo}</a></li>
+  ));
+  const rotuloIndice = en ? "On this page" : "Nesta página";
   return (
-    <>
-      <p>
-        Estes termos valem para quem usa o site tokacompany.com.br e as ferramentas da Toka
-        Company ligadas a ele.
-      </p>
-
-      <h2>O site</h2>
-      <p>
-        O site apresenta o trabalho da Toka em marketing para profissionais de saúde e recebe
-        pedidos de contato. Os exemplos e as demonstrações mostram como o trabalho funciona e não
-        são promessa de resultado para o seu caso.
-      </p>
-
-      <h2>Formulários</h2>
-      <p>
-        Ao enviar um formulário, você confirma que os dados são seus (ou que tem permissão para
-        enviá-los) e aceita ser procurado pela Toka sobre o assunto do formulário, por telefone,
-        WhatsApp ou e-mail. O que fazemos com esses dados está na{" "}
-        <a href="/privacidade">Política de Privacidade</a>.
-      </p>
-
-      <h2>Compras</h2>
-      <p>
-        Os produtos vendidos pelo site são cobrados pela Hubla. Preço, entrega e reembolso aparecem
-        na oferta e no checkout, e valem os direitos do Código de Defesa do Consumidor.
-      </p>
-
-      <h2>Ferramentas ligadas ao Google</h2>
-      <p>
-        A Toka usa ferramentas próprias que se conectam à API do Google Ads para ler os dados das
-        contas de anúncio que administra para os clientes e informar ao Google quais cliques viraram
-        contato, sem dado pessoal. Quem autorizou o acesso pode removê-lo
-        quando quiser, em{" "}
-        <a href={PERMISSOES_GOOGLE} target="_blank" rel="noreferrer">
-          myaccount.google.com/permissions
+    <article className="doc" lang={en ? "en" : "pt-BR"} id={en ? "english" : "portugues"} data-tipo={tipo}>
+      <div className="cab">
+        <T>{d.titulo}</T>
+        <p className="rotulo">{d.vigencia}</p>
+        <a className="ligacao" href={en ? "#portugues" : "#english"} hrefLang={en ? "pt-BR" : "en"}>
+          {en ? "Versão em português" : "English version"}
         </a>
-        .
-      </p>
-
-      <h2>Marca e conteúdo</h2>
-      <p>
-        Os textos, as imagens e a marca Toka não podem ser copiados para uso comercial sem
-        autorização.
-      </p>
-
-      <h2>Limites</h2>
-      <p>
-        O site pode mudar ou sair do ar sem aviso. Links para outros sites (Instagram, WhatsApp,
-        Hubla) seguem as regras de cada um.
-      </p>
-      <p>Estes termos seguem a lei brasileira.</p>
-    </>
+      </div>
+      <div className="grade">
+        <nav className="indice" aria-label={rotuloIndice}>
+          <p className="rotulo">{rotuloIndice}</p>
+          <ol>{indice}</ol>
+        </nav>
+        <div className="texto">
+          <details className="indice-m">
+            <summary>{rotuloIndice}</summary>
+            <ol>{indice}</ol>
+          </details>
+          {d.intro.map((b, i) => <div key={i} className="lead"><Bloco b={b} /></div>)}
+          {d.secoes.map((s) => (
+            <section key={s.id} id={pre + s.id} className={s.id === "resumo" || s.id === "summary" ? "resumo" : undefined}>
+              <S>{s.titulo}</S>
+              {s.blocos.map((b, i) => <Bloco key={i} b={b} />)}
+            </section>
+          ))}
+        </div>
+      </div>
+    </article>
   );
 }
-
-const PAGINAS = {
-  privacidade: { titulo: "Política de Privacidade", data: "Atualizada em 14 de outubro de 2026", Texto: Privacidade },
-  termos: { titulo: "Termos de Uso", data: "Atualizados em 14 de outubro de 2026", Texto: Termos },
-};
 
 export default function PaginaLegal({ tipo }) {
-  const { titulo, data, Texto } = PAGINAS[tipo];
+  const dados = textos[tipo];
+  const meta = PAGINAS_LEGAIS[tipo];
 
+  useLayoutEffect(() => {
+    // O fundo do documento acompanha o papel enquanto a página está montada (como na home v6).
+    document.title = meta.titulo;
+    const html = document.documentElement.style;
+    const body = document.body.style;
+    const antes = [html.backgroundColor, body.backgroundColor];
+    html.backgroundColor = PAPEL;
+    body.backgroundColor = PAPEL;
+    return () => {
+      document.documentElement.classList.remove("iv6-cedo");
+      html.backgroundColor = antes[0];
+      body.backgroundColor = antes[1];
+    };
+  }, [meta.titulo]);
+
+  // Índice: marca a seção que está na leitura. Só estado (cor e traço), sem movimento.
   useEffect(() => {
-    document.title = `${titulo} | Toka`;
-  }, [titulo]);
+    const secoes = [...document.querySelectorAll(".lg .doc section[id]")];
+    if (!("IntersectionObserver" in window) || !secoes.length) return;
+    const links = new Map();
+    document.querySelectorAll(".lg .indice a").forEach((a) => links.set(a.getAttribute("href").slice(1), a));
+    const io = new IntersectionObserver(
+      (es) => {
+        es.forEach((e) => {
+          if (!e.isIntersecting) return;
+          links.forEach((a, id) => (id === e.target.id ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current")));
+        });
+      },
+      { rootMargin: "-80px 0px -70% 0px" }
+    );
+    secoes.forEach((s) => io.observe(s));
+    return () => io.disconnect();
+  }, [tipo]);
 
   return (
-    <>
-      <Tokens />
-      <Page className="toka">
-        <Topo>
-          <a href="/" aria-label="Toka, página inicial">
-            <img src={logo} alt="Toka" />
-          </a>
-          <span>{tipo === "privacidade" ? "Privacidade" : "Termos"}</span>
-        </Topo>
+    <div className="iv6 lg">
+      <header className="topo" id="topo">
+        <div className="in"><div className="col">
+          <a className="marca" href="/" aria-label="Toka, início"><img src="/inicio/img/logo-tinta.png" alt="Toka" width="74" height="24" /></a>
+          <div className="meio">
+            <nav aria-label="Páginas legais">
+              {LINKS.map(([k, nome]) => (
+                <a key={k} href={PAGINAS_LEGAIS[k].rota} {...(k === tipo ? { "aria-current": "page" } : {})}>{nome}</a>
+              ))}
+            </nav>
+          </div>
+          <a className="botao" href="/"><span className="longo">Voltar ao site</span><span className="curto">Site</span></a>
+        </div></div>
+      </header>
 
-        <Corpo>
-          <Inner>
-            <Coluna>
-              <H1>{titulo}</H1>
-              <Data>{data}</Data>
-              <Texto />
-              <Rodape>
-                Contato: <Email />
-              </Rodape>
-            </Coluna>
-          </Inner>
-        </Corpo>
-      </Page>
-    </>
+      <main>
+        <div className="in"><div className="col">
+          <Documento d={dados.pt} en={false} tipo={tipo} />
+          <Documento d={dados.en} en tipo={tipo} />
+        </div></div>
+        <i className="fio" aria-hidden="true" />
+      </main>
+
+      <Rodape />
+    </div>
   );
 }

@@ -1,0 +1,51 @@
+{
+ "tags": {
+  "site": "e2e566a4-54d5-4a57-9935-64540739c347",
+  "aplicacao-blefaro": "090985ec-ccdf-4bc4-8912-6f332322e2f2",
+  "aplicacao-gargalo": "5a104eae-d1c4-4f8b-b86f-77ba452ea31c",
+  "lp-habitat": "7d34fb71-153c-4f4f-8187-8e6d52288520",
+  "incompleto": "05a97970-49fa-463e-a1c7-3aafea03c752",
+  "qualificado": "9888695b-fcb0-47b1-bfce-1d2e7d2d225a",
+  "reprovado": "478ac0e1-d9d4-4bb3-9898-60d58ee94895",
+  "teste": "94bc8ea5-1c0d-44f4-980e-cd48a46f9a58"
+ },
+ "campos": [
+  "site_formulario",
+  "site_lead_id",
+  "site_qualificado",
+  "site_score",
+  "site_temperatura",
+  "site_urgencia",
+  "site_prioridade_sdr",
+  "site_motivo_reprovacao",
+  "site_faturamento_mensal",
+  "site_investimento_marketing",
+  "site_origem_paciente",
+  "site_procedimento_principal",
+  "site_registro_profissional",
+  "site_volume_blefaro_mes",
+  "site_estrutura_atendimento",
+  "site_vende_protocolo_completo",
+  "site_site_atual",
+  "site_desafio_principal",
+  "site_cidade",
+  "site_gclid",
+  "site_fbclid"
+ ],
+ "funil": "b81e782c-f3a3-4d1a-a7dc-a4e6b984a9ab",
+ "etapas": {
+  "Novo lead": "55670031-e5ca-45f8-be5e-8666206ea131",
+  "Em conversa": "eedc87b5-7c64-4b5a-bdd1-ef67ff0a1e60",
+  "Entrar em contato": "e176dfc5-7172-42ce-857e-ca1997cc66e7",
+  "Call agendada": "7d4d05f7-e3d3-4ded-80b4-f18f153cf290",
+  "Reagendar": "ada3a9dd-8389-423d-8709-8e2d9876b9b6",
+  "Compareceu MARCAR R1": "0fee71fd-6089-4792-9b92-7308c7714e07",
+  "Proposta enviada": "baabb79c-fcde-4922-a79c-fc4fcae9ac71",
+  "R1 marcada": "74445314-a8bc-41b6-9892-39c94c1af8c0",
+  "R1 feita": "a9f6ab9a-4b0d-4957-a009-abb0e7269862",
+  "R2 marcada": "8e028eda-d34e-4eba-9bca-4fb1d5ca494f",
+  "Fechou": "7fbac65d-9fa7-4b29-8516-66573340b033",
+  "Perdido": "465698b9-be00-496d-99ec-747c00e2e293",
+  "Inválido": "880f85ad-881b-4a26-8573-0d5f8f978490"
+ }
+}

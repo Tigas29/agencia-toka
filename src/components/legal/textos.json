@@ -1,0 +1,2378 @@
+{
+ "privacidade": {
+  "pt": {
+   "titulo": "Política de Privacidade",
+   "vigencia": "Vigente desde 4 de dezembro de 2026",
+   "intro": [
+    {
+     "t": "p",
+     "itens": [
+      "Se você preencheu um formulário no site da Toka, falou com a gente pelo WhatsApp, comentou num post das nossas redes ou autorizou uma ferramenta nossa a ler a sua conta de anúncios no Google, esta página diz o que recebemos, para que usamos, com quem dividimos, por quanto tempo guardamos e como pedir que seja apagado."
+     ]
+    }
+   ],
+   "secoes": [
+    {
+     "titulo": "Resumo",
+     "id": "resumo",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "A Toka não vende nem aluga dado pessoal a ninguém."
+        ],
+        [
+         "Os tokens de acesso às redes sociais ficam no nosso servidor e não são repassados."
+        ],
+        [
+         "Quem conectou uma conta pode desconectar quando quiser, na própria plataforma ou com um e-mail para nós."
+        ],
+        [
+         "Para ver, corrigir ou apagar os seus dados, escreva para mkt@tokacompany.com.br. Respondemos em até 15 dias."
+        ],
+        [
+         "O passo a passo da exclusão está em ",
+         {
+          "a": "tokacompany.com.br/exclusao-de-dados",
+          "href": "/exclusao-de-dados"
+         },
+         "."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "1. Quem cuida dos seus dados",
+     "id": "quem-cuida-dos-seus-dados",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "A controladora é a Toka Company Ltda., inscrita no CNPJ 64.676.183/0001-42, com sede em Taboão da Serra/SP. Nesta política, \"Toka\", \"nós\" e \"a gente\" querem dizer essa empresa."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "O encarregado pelo tratamento de dados pessoais, previsto na LGPD, é Tiago Santos, no e-mail mkt@tokacompany.com.br."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2. O que esta política cobre",
+     "id": "o-que-esta-politica-cobre",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "O site tokacompany.com.br e as páginas dele, inclusive os formulários de aplicação e diagnóstico."
+        ],
+        [
+         "O WhatsApp de atendimento da Toka."
+        ],
+        [
+         "O hub de redes sociais em social.tokacompany.com.br, uma ferramenta interna que a equipe da Toka usa para publicar, agendar e acompanhar os números das contas da Toka Company e das contas pessoais do Tiago Santos, que dirige a Toka."
+        ],
+        [
+         "A ferramenta que se conecta à API do Google Ads para ler os números das contas de anúncio que a Toka administra para clientes."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3. Dados que você nos manda pelo site",
+     "id": "dados-que-voce-nos-manda-pelo-site",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Nos formulários, recebemos o que você escreve: nome, WhatsApp ou telefone, e-mail, o @ do Instagram, o site, a especialidade, a cidade e as respostas sobre a sua clínica (faturamento, investimento em marketing, estrutura de atendimento, volume de procedimentos e o principal desafio do momento). Cada formulário usa uma parte dessa lista, e nenhum pede dado de paciente. Nos campos abertos, não escreva nome nem informação de saúde de paciente."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Alguns formulários mandam para a gente o que já foi preenchido a partir da etapa do Instagram, mesmo que você pare antes do fim. É assim que conseguimos voltar a falar com quem começou e não terminou."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Junto com as respostas chega a origem da visita: os parâmetros utm, gclid e fbclid do link em que você clicou. Eles mostram de qual anúncio ou página você veio."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Enquanto você preenche, o seu navegador guarda um rascunho (armazenamento local) para você continuar de onde parou. Esse rascunho fica no seu aparelho e é apagado quando o envio termina."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4. Cookies e o que o site registra",
+     "id": "cookies-e-o-que-o-site-registra",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Na primeira visita, o site mostra um aviso com dois botões do mesmo tamanho: Aceitar e Recusar. Enquanto você não escolhe, nenhuma ferramenta de anúncio carrega."
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Só se você aceitar"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Google Tag Manager"
+         },
+         ", do Google: carrega o Pixel da Meta e as demais ferramentas de medição e de anúncio do site. Sozinho, não guarda dado seu."
+        ],
+        [
+         {
+          "b": "Pixel da Meta"
+         },
+         ": registra as páginas vistas, os cliques nos botões e o envio de formulário, e usa cookies (_fbp e _fbc) para ligar a visita ao anúncio que trouxe você."
+        ],
+        [
+         {
+          "b": "API de Conversões da Meta"
+         },
+         ": quando você envia um formulário, o nome, o e-mail, o telefone e a cidade passam pelo nosso servidor de automação e seguem para a Meta convertidos em hash, um código que não volta a ser o dado original. Com ele a Meta reconhece que o anúncio gerou um contato."
+        ],
+        [
+         {
+          "b": "Microsoft Clarity"
+         },
+         ": só nas páginas do Protocolo, onde vendemos um produto. Grava cliques, rolagem e movimento na página, sem identificar quem você é. É assim que vemos em que ponto a página confunde quem lê."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Se você recusar, nada disso carrega, e o site funciona do mesmo jeito. A escolha fica guardada no seu navegador, e você pode mudar de ideia quando quiser no link \"Cookies\", no rodapé."
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Com ou sem o seu aceite"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Google Fonts"
+         },
+         ": as fontes do site vêm dos servidores do Google, que recebem o endereço IP do seu aparelho quando a página carrega."
+        ],
+        [
+         {
+          "b": "Registros de acesso"
+         },
+         ": o servidor do site anota o endereço IP, a data, a hora e a página pedida, como exige o Marco Civil da Internet."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Você também pode bloquear ou apagar os cookies nas configurações do navegador."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5. WhatsApp",
+     "id": "whatsapp",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Quando você clica no botão de WhatsApp do site, ou depois de enviar um formulário, a conversa acontece no número de atendimento da Toka. O primeiro atendimento pode ser feito por uma assistente virtual com inteligência artificial. A equipe da Toka acompanha as conversas e assume quando é preciso. Para gerar a resposta, o texto, os áudios e as imagens que você manda passam por fornecedores de inteligência artificial."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "As respostas do formulário e da conversa também servem para classificar o contato, por exemplo, para ver se o perfil combina com o que a Toka atende. Se uma decisão tomada só de forma automática afetar você, peça a revisão: uma pessoa da equipe olha o caso."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6. Pagamentos",
+     "id": "pagamentos",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "As compras feitas pelo site são processadas pela Hubla, na página de pagamento dela. A Toka não recebe nem guarda número de cartão. O que você informa no pagamento segue a política de privacidade da Hubla."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "7. O hub de redes sociais",
+     "id": "o-hub-de-redes-sociais",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O hub em social.tokacompany.com.br roda o Postiz, um programa de código aberto que instalamos no nosso próprio servidor. Só a equipe da Toka tem login, e o cadastro é fechado: o hub não é oferecido a outras pessoas ou empresas. As contas conectadas são as da Toka Company e as do Tiago Santos."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Para cada rede, o hub lê e grava só o que precisa para publicar, agendar e mostrar os números."
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Meta (Facebook, Instagram e Threads)"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "nome, ID e foto da conta; as páginas do Facebook que administramos e as contas do Instagram ligadas a elas;"
+        ],
+        [
+         "os posts que publicamos (texto, imagem, vídeo, data e link);"
+        ],
+        [
+         "os comentários e as respostas nesses posts, com o nome de usuário e o texto de quem comentou;"
+        ],
+        [
+         "os números da conta e dos posts: alcance, visualizações, reações, comentários, compartilhamentos e quantas pessoas seguem a conta."
+        ]
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Google (YouTube Data API e YouTube Analytics API)"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "nome, e-mail e foto da conta Google usada para entrar;"
+        ],
+        [
+         "nome, ID e foto do canal, e a lista de vídeos dele;"
+        ],
+        [
+         "os vídeos que enviamos, com título, descrição, miniatura e configuração de privacidade;"
+        ],
+        [
+         "os números do YouTube Analytics: visualizações, tempo assistido, inscrições ganhas e perdidas, marcações de \"Gostei\" e comentários."
+        ]
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "LinkedIn"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "nome, ID, foto e e-mail do perfil, pelo login do LinkedIn;"
+        ],
+        [
+         "as páginas de empresa que administramos;"
+        ],
+        [
+         "os posts que publicamos, os comentários neles e os números dos posts e das páginas."
+        ]
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "TikTok"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "nome de exibição, ID e foto da conta (perfil básico);"
+        ],
+        [
+         "o envio de vídeo, para publicar ou para a caixa de rascunhos do app;"
+        ],
+        [
+         "os números do perfil e dos vídeos: visualizações, reações, comentários, compartilhamentos e quantas pessoas seguem a conta."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Para que usamos."
+        },
+        " Para publicar e agendar posts nas nossas contas, conferir se foram ao ar, ler os comentários que a equipe vai responder e montar relatórios de desempenho dessas mesmas contas. Esses dados não viram anúncio, não montam perfil de ninguém, não são vendidos e não treinam modelo de inteligência artificial."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Onde ficam os tokens."
+        },
+        " Cada conta conectada gera um token de acesso. Os tokens ficam no banco de dados do hub, no nosso servidor. Só o hub usa esses tokens, e só para as ações descritas acima. Nenhum token é repassado a terceiros."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Por quanto tempo."
+        },
+        " Enquanto a conta estiver conectada. Quando ela é desconectada do hub, uma rotina diária apaga o token de acesso, o token de renovação, o nome e a foto do perfil, e em até 24 horas perdemos o acesso à conta. Essa rotina não apaga o texto e a mídia (imagens e vídeos) dos posts agendados ou publicados pelo hub nem o ID da conta, que liga os posts a ela. Esses itens saem só a pedido, em até 7 dias depois de um e-mail para mkt@tokacompany.com.br. Quando buscamos um @ para marcar num post, o hub guarda o nome, o @ e a foto dos perfis que aparecem na busca, e outra rotina apaga essa cópia em até 30 dias. Os números do YouTube Analytics ficam guardados só enquanto servem ao relatório, e conferimos a autorização a cada 30 dias. Os demais dados recebidos do YouTube são atualizados ou apagados em até 30 dias."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Cookie do hub."
+        },
+        " O hub usa um cookie de sessão no navegador de quem faz login, que é sempre alguém da equipe da Toka, para manter a pessoa conectada."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Desconectar."
+        },
+        " Quem conectou uma conta pode tirar o acesso do hub a qualquer momento, sem falar com a gente, nas configurações da própria plataforma. O caminho de cada rede, com link, está na página de ",
+        {
+         "a": "exclusão de dados",
+         "href": "/exclusao-de-dados"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "8. Google e YouTube",
+     "id": "google-e-youtube",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O hub usa os Serviços de API do YouTube. Quem conecta um canal fica sujeito também aos ",
+        {
+         "a": "Termos de Serviço do YouTube",
+         "href": "https://www.youtube.com/t/terms"
+        },
+        " e à ",
+        {
+         "a": "Política de Privacidade do Google",
+         "href": "https://policies.google.com/privacy"
+        },
+        "."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "O uso e a transferência, pela Toka, de informações recebidas das APIs do Google seguem a ",
+        {
+         "a": "Política de Dados do Usuário dos Serviços de API do Google",
+         "href": "https://developers.google.com/terms/api-services-user-data-policy"
+        },
+        ", inclusive os requisitos de Uso Limitado."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Além do caminho de exclusão descrito nesta política, você pode revogar o acesso da Toka aos seus dados na ",
+        {
+         "a": "página de permissões da Conta do Google",
+         "href": "https://security.google.com/settings/security/permissions"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "9. A ferramenta da API do Google Ads",
+     "id": "a-ferramenta-da-api-do-google-ads",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "A Toka administra contas de anúncio no Google para clientes e usa a API do Google Ads para ler os números dessas contas: investimento, cliques, impressões e conversões por campanha. Também devolve ao Google, sem nome, telefone ou e-mail, o código do clique de quem virou conversa, agendamento ou comparecimento, para o anúncio aprender com o resultado real."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Isso vale só para as contas que o dono autorizou na tela de permissão do Google. Os dados servem para montar relatórios e painéis para o próprio dono da conta e para melhorar os anúncios dele, e não são vendidos nem usados para outro fim. O acesso pode ser revogado a qualquer momento na ",
+        {
+         "a": "página de permissões da Conta do Google",
+         "href": "https://security.google.com/settings/security/permissions"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "10. Com quem dividimos",
+     "id": "com-quem-dividimos",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Hospedagem"
+         },
+         ": os servidores que contratamos, onde rodam o site, os formulários, o hub e a automação."
+        ],
+        [
+         {
+          "b": "CRM"
+         },
+         ": o sistema em que organizamos os contatos comerciais (hoje, o Kommo e o CRM próprio da Toka)."
+        ],
+        [
+         {
+          "b": "Meta"
+         },
+         ": Pixel, API de Conversões e WhatsApp."
+        ],
+        [
+         {
+          "b": "Google"
+         },
+         ": Tag Manager e as fontes do site."
+        ],
+        [
+         {
+          "b": "Microsoft"
+         },
+         ": Clarity, nas páginas do Protocolo."
+        ],
+        [
+         {
+          "b": "Fornecedores de inteligência artificial"
+         },
+         ": geram as respostas da assistente do WhatsApp e transcrevem áudios."
+        ],
+        [
+         {
+          "b": "Hubla"
+         },
+         ": pagamentos."
+        ],
+        [
+         {
+          "b": "Autoridades públicas"
+         },
+         ", quando a lei ou uma ordem judicial exigir."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Esses fornecedores tratam os dados em nome da Toka e só para o serviço que prestam. Os dados que o hub recebe das APIs das redes sociais não vão para nenhum deles: ficam no nosso servidor. O que sai do hub é o post, para a rede em que ele é publicado."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "11. Dados fora do Brasil",
+     "id": "dados-fora-do-brasil",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Meta, Google, Microsoft, LinkedIn, TikTok, o CRM e os fornecedores de inteligência artificial guardam dados em servidores fora do Brasil, principalmente nos Estados Unidos e na Europa. Essas transferências seguem o art. 33 da LGPD e as cláusulas contratuais que esses fornecedores adotam para proteger os dados."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "12. Bases legais",
+     "id": "bases-legais",
+     "blocos": [
+      {
+       "t": "tabela",
+       "cab": [
+        [
+         "Para quê"
+        ],
+        [
+         "Base na LGPD"
+        ]
+       ],
+       "linhas": [
+        [
+         [
+          "Responder ao formulário e conduzir a conversa comercial que você pediu"
+         ],
+         [
+          "procedimentos preliminares a um contrato, a pedido do titular (art. 7º, V)"
+         ]
+        ],
+        [
+         [
+          "Prestar o serviço contratado, inclusive a ferramenta do Google Ads"
+         ],
+         [
+          "execução de contrato (art. 7º, V)"
+         ]
+        ],
+        [
+         [
+          "Medir anúncios, classificar contatos e ler comentários nos nossos posts"
+         ],
+         [
+          "legítimo interesse (art. 7º, IX), com direito de oposição"
+         ]
+        ],
+        [
+         [
+          "Carregar o Pixel da Meta, o Microsoft Clarity e as demais ferramentas de medição e de anúncio do site"
+         ],
+         [
+          "consentimento (art. 7º, I), que você retira quando quiser no link \"Cookies\" do rodapé"
+         ]
+        ],
+        [
+         [
+          "Guardar registros de acesso e documentos fiscais"
+         ],
+         [
+          "obrigação legal (art. 7º, II)"
+         ]
+        ],
+        [
+         [
+          "Defender a Toka em processo judicial ou administrativo"
+         ],
+         [
+          "exercício regular de direitos (art. 7º, VI)"
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "13. Por quanto tempo guardamos",
+     "id": "por-quanto-tempo-guardamos",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Contatos comerciais"
+         },
+         " (formulário, WhatsApp e CRM): enquanto a conversa estiver ativa e por até 2 anos depois do último contato."
+        ],
+        [
+         {
+          "b": "Clientes"
+         },
+         ": durante o contrato e por 5 anos depois do fim, prazo das obrigações fiscais e de defesa em processo."
+        ],
+        [
+         {
+          "b": "Registros de acesso ao site"
+         },
+         ": 6 meses, como manda o Marco Civil da Internet (Lei 12.965/2014, art. 15)."
+        ],
+        [
+         {
+          "b": "Hub de redes sociais"
+         },
+         ": tokens, nome e foto do perfil ficam enquanto a conta estiver conectada e até 24 horas depois da desconexão. Os perfis que aparecem na busca de @ para marcar num post ficam até 30 dias. O texto e a mídia dos posts e o ID da conta ficam até um pedido de exclusão e saem em até 7 dias depois dele."
+        ],
+        [
+         {
+          "b": "Cópias de segurança"
+         },
+         ": são substituídas automaticamente e deixam de existir em até 30 dias."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Se você pedir, apagamos antes desses prazos, menos o que a lei manda guardar."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "14. Seus direitos",
+     "id": "seus-direitos",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "A Lei Geral de Proteção de Dados (Lei 13.709/2018, art. 18) dá a você o direito de:"
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "saber se tratamos dados seus e ter acesso a eles;"
+        ],
+        [
+         "corrigir dado incompleto, errado ou desatualizado;"
+        ],
+        [
+         "pedir anonimização, bloqueio ou eliminação do que for desnecessário ou tratado fora da lei;"
+        ],
+        [
+         "levar os seus dados para outro fornecedor (portabilidade);"
+        ],
+        [
+         "pedir a eliminação dos dados tratados com o seu consentimento, e revogar esse consentimento;"
+        ],
+        [
+         "saber com quem dividimos os seus dados;"
+        ],
+        [
+         "saber que pode não dar consentimento, e o que acontece se não der;"
+        ],
+        [
+         "se opor a um tratamento feito com base no legítimo interesse;"
+        ],
+        [
+         "pedir que uma pessoa revise uma decisão tomada só de forma automática (art. 20)."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Para qualquer um desses pedidos, escreva para mkt@tokacompany.com.br. Podemos pedir uma confirmação de que é você, para não entregar dado a outra pessoa. Respondemos em até 15 dias. Se achar que não resolvemos, você pode reclamar à Autoridade Nacional de Proteção de Dados, em ",
+        {
+         "a": "gov.br/anpd",
+         "href": "https://www.gov.br/anpd"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "15. Segurança",
+     "id": "seguranca",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Os dados ficam em servidores com acesso restrito à equipe, por senha. O site e o hub só abrem por conexão criptografada (HTTPS). Tokens e senhas não ficam no código do site, e o banco do hub tem cópia de segurança diária. Se acontecer um incidente que possa trazer risco ou dano a você, avisamos você e a ANPD, como manda o art. 48 da LGPD."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "16. Menores de idade",
+     "id": "menores-de-idade",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O site e as ferramentas são feitos para profissionais e empresas. Não coletamos de propósito dados de menores de 18 anos."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "17. Mudanças",
+     "id": "mudancas",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Quando esta política mudar, a data no topo muda junto. Mudança que afete o que fazemos com os seus dados aparece destacada no início da página."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Contato",
+     "id": "contato",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Encarregado: Tiago Santos · mkt@tokacompany.com.br",
+        {
+         "br": true
+        },
+        "Toka Company Ltda. · CNPJ 64.676.183/0001-42 · Taboão da Serra/SP"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Privacy Policy",
+   "vigencia": "Effective December 4, 2026",
+   "intro": [
+    {
+     "t": "p",
+     "itens": [
+      "If you filled out a form on the Toka website, talked to us on WhatsApp, commented on a post on our social media accounts or authorized one of our tools to read your Google advertising account, this page explains what we receive, what we use it for, who we share it with, how long we keep it and how to ask us to delete it."
+     ]
+    }
+   ],
+   "secoes": [
+    {
+     "titulo": "Summary",
+     "id": "summary",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "Toka does not sell or rent personal data to anyone."
+        ],
+        [
+         "Access tokens for social media accounts are stored on our own server and are never handed over to anyone."
+        ],
+        [
+         "Whoever connected an account can disconnect it at any time, in the platform itself or by sending us an email."
+        ],
+        [
+         "To see, correct or delete your data, write to mkt@tokacompany.com.br. We reply within 15 days."
+        ],
+        [
+         "Step-by-step deletion instructions are at ",
+         {
+          "a": "tokacompany.com.br/exclusao-de-dados",
+          "href": "/exclusao-de-dados#english"
+         },
+         "."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "1. Who is responsible for your data",
+     "id": "who-is-responsible-for-your-data",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The data controller is Toka Company Ltda., registered under CNPJ 64.676.183/0001-42, with headquarters in Taboão da Serra, São Paulo, Brazil. In this policy, \"Toka\", \"we\" and \"us\" mean this company."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Our Data Protection Officer (the \"encarregado\" required by the Brazilian General Data Protection Law, LGPD) is Tiago Santos, at mkt@tokacompany.com.br."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2. What this policy covers",
+     "id": "what-this-policy-covers",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "The website tokacompany.com.br and its pages, including the application and assessment forms."
+        ],
+        [
+         "Toka's customer service WhatsApp number."
+        ],
+        [
+         "The social media hub at social.tokacompany.com.br, an internal tool the Toka team uses to publish, schedule and track the numbers of the Toka Company accounts and of the personal accounts of Tiago Santos, who runs Toka."
+        ],
+        [
+         "The tool that connects to the Google Ads API to read the numbers of the advertising accounts Toka manages for its clients."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3. Data you send us through the website",
+     "id": "data-you-send-us-through-the-website",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "In the forms, we receive what you type: name, WhatsApp or phone number, email, Instagram handle, website, specialty, city and your answers about your practice (revenue, marketing budget, front desk structure, number of procedures and your main challenge right now). Each form uses part of this list, and none asks for patient data. In open fields, please do not write any patient's name or health information."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Some forms send us what has already been filled in from the Instagram step onward, even if you stop before the end. This is how we can get back in touch with people who started and did not finish."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Along with your answers we receive the source of your visit: the utm, gclid and fbclid parameters of the link you clicked. They show which ad or page brought you."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "While you fill out a form, your browser keeps a draft (local storage) so you can pick up where you left off. The draft stays on your device and is deleted once the form is submitted."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4. Cookies and what the website records",
+     "id": "cookies-and-what-the-website-records",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "On your first visit, the website shows a notice with two buttons of the same size: \"Aceitar\" (Accept) and \"Recusar\" (Decline). Until you choose, no advertising tool loads."
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Only if you accept"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Google Tag Manager"
+         },
+         ", by Google: loads the Meta Pixel and the website's other measurement and advertising tools. On its own, it does not store your data."
+        ],
+        [
+         {
+          "b": "Meta Pixel"
+         },
+         ": records page views, button clicks and form submissions, and uses cookies (_fbp and _fbc) to link your visit to the ad that brought you."
+        ],
+        [
+         {
+          "b": "Meta Conversions API"
+         },
+         ": when you submit a form, your name, email, phone number and city go through our automation server and reach Meta as a hash, a code that cannot be turned back into the original data. Meta uses it to recognize that the ad generated a contact."
+        ],
+        [
+         {
+          "b": "Microsoft Clarity"
+         },
+         ": only on the Protocolo pages, where we sell a product. It records clicks, scrolling and movement on the page, without identifying who you are. This shows us where a page confuses readers."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "If you decline, none of this loads and the website works the same way. Your choice is stored in your browser, and you can change it at any time through the \"Cookies\" link in the footer."
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Whether or not you accept"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Google Fonts"
+         },
+         ": the website fonts are served by Google, which receives your device's IP address when the page loads."
+        ],
+        [
+         {
+          "b": "Access logs"
+         },
+         ": the website server records the IP address, date, time and page requested, as required by the Brazilian Internet Civil Framework (Marco Civil da Internet)."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "You can also block or delete cookies in your browser settings."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5. WhatsApp",
+     "id": "whatsapp",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "When you click the WhatsApp button on the website, or after you submit a form, the conversation takes place on Toka's customer service number. The first replies may come from a virtual assistant powered by artificial intelligence. The Toka team follows the conversations and steps in when needed. To generate replies, the text, audio and images you send are processed by artificial intelligence providers."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Your form and chat answers are also used to classify the contact, for example to check whether your profile matches what Toka works with. If a decision made solely by automated means affects you, ask for a review and a team member will look at your case."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6. Payments",
+     "id": "payments",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Purchases made through the website are processed by Hubla, on its own checkout page. Toka does not receive or store card numbers. What you enter at checkout is covered by Hubla's privacy policy."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "7. The social media hub",
+     "id": "the-social-media-hub",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The hub at social.tokacompany.com.br runs Postiz, an open-source application we installed on our own server. Only the Toka team has a login, and sign-up is closed: the hub is not offered to other people or companies. The connected accounts belong to Toka Company and to Tiago Santos."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "For each network, the hub reads and stores only what it needs to publish, schedule and show the numbers."
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Meta (Facebook, Instagram and Threads)"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "account name, ID and profile picture; the Facebook Pages we manage and the Instagram accounts linked to them;"
+        ],
+        [
+         "the posts we publish (text, image, video, date and link);"
+        ],
+        [
+         "comments and replies on those posts, including the username and text of the person who commented;"
+        ],
+        [
+         "account and post metrics: reach, views, reactions, comments, shares and follower count."
+        ]
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "Google (YouTube Data API and YouTube Analytics API)"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "name, email and profile picture of the Google account used to sign in;"
+        ],
+        [
+         "channel name, ID and picture, and the channel's list of videos;"
+        ],
+        [
+         "the videos we upload, with title, description, thumbnail and privacy setting;"
+        ],
+        [
+         "YouTube Analytics metrics: views, watch time, subscribers gained and lost, likes and comments."
+        ]
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "LinkedIn"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "profile name, ID, picture and email, through Sign In with LinkedIn;"
+        ],
+        [
+         "the company Pages we manage;"
+        ],
+        [
+         "the posts we publish, the comments on them and the metrics of those posts and Pages."
+        ]
+       ]
+      },
+      {
+       "t": "sub",
+       "texto": "TikTok"
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "display name, ID and avatar (basic profile);"
+        ],
+        [
+         "video upload, to publish directly or to send to the app's drafts inbox;"
+        ],
+        [
+         "profile and video metrics: views, likes, comments, shares and follower count."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "What we use it for."
+        },
+        " To publish and schedule posts on our own accounts, check that they went live, read the comments the team will answer and build performance reports for those same accounts. This data is not used for advertising, is not used to profile anyone, is not sold and is not used to train artificial intelligence models."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Where tokens are kept."
+        },
+        " Each connected account generates an access token. Tokens are stored in the hub's database, on our own server. Only the hub uses these tokens, and only for the actions described above. No token is shared with third parties."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "How long we keep it."
+        },
+        " While the account is connected. When it is disconnected from the hub, a daily routine deletes the access token, the refresh token and the profile name and picture, so within 24 hours we lose access to the account. This routine does not delete the text and media (images and videos) of posts scheduled or published through the hub or the account ID, which links those posts to it. These are deleted only on request, within 7 days of an email to mkt@tokacompany.com.br. When we search for a handle to mention in a post, the hub stores the name, handle and picture of the profiles that show up in the search, and another routine deletes that copy within 30 days. YouTube Analytics metrics are kept only while they serve the report, and we check every 30 days that the authorization is still valid. All other data received from YouTube is refreshed or deleted within 30 days."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Hub cookie."
+        },
+        " The hub sets a session cookie in the browser of whoever logs in, always a member of the Toka team, to keep that person signed in."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        {
+         "b": "Disconnecting."
+        },
+        " Whoever connected an account can remove the hub's access at any time, without contacting us, in the platform's own settings. The path for each network, with links, is on the ",
+        {
+         "a": "data deletion page",
+         "href": "/exclusao-de-dados#english"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "8. Google and YouTube",
+     "id": "google-and-youtube",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The hub uses YouTube API Services. Anyone who connects a channel is also subject to the ",
+        {
+         "a": "YouTube Terms of Service",
+         "href": "https://www.youtube.com/t/terms"
+        },
+        " and the ",
+        {
+         "a": "Google Privacy Policy",
+         "href": "https://policies.google.com/privacy"
+        },
+        "."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Toka's use and transfer to any other app of information received from Google APIs will adhere to the ",
+        {
+         "a": "Google API Services User Data Policy",
+         "href": "https://developers.google.com/terms/api-services-user-data-policy"
+        },
+        ", including the Limited Use requirements."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "In addition to the deletion process described in this policy, you can revoke Toka's access to your data on the ",
+        {
+         "a": "Google security settings page",
+         "href": "https://security.google.com/settings/security/permissions"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "9. The Google Ads API tool",
+     "id": "the-google-ads-api-tool",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Toka manages Google advertising accounts for its clients and uses the Google Ads API to read the numbers of those accounts: spend, clicks, impressions and conversions per campaign. It also sends back to Google, with no name, phone number or email, the click ID of people who became a conversation, an appointment or a visit, so the ads can learn from real results."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "This applies only to accounts whose owner authorized it on Google's consent screen. The data is used to build reports and dashboards for the account owner and to improve that owner's ads, and it is not sold or used for any other purpose. Access can be revoked at any time on the ",
+        {
+         "a": "Google security settings page",
+         "href": "https://security.google.com/settings/security/permissions"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "10. Who we share data with",
+     "id": "who-we-share-data-with",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Hosting"
+         },
+         ": the servers we contract, where the website, the forms, the hub and the automation run."
+        ],
+        [
+         {
+          "b": "CRM"
+         },
+         ": the system where we organize sales contacts (currently Kommo and Toka's own CRM)."
+        ],
+        [
+         {
+          "b": "Meta"
+         },
+         ": Pixel, Conversions API and WhatsApp."
+        ],
+        [
+         {
+          "b": "Google"
+         },
+         ": Tag Manager and the website fonts."
+        ],
+        [
+         {
+          "b": "Microsoft"
+         },
+         ": Clarity, on the Protocolo pages."
+        ],
+        [
+         {
+          "b": "Artificial intelligence providers"
+         },
+         ": generate the WhatsApp assistant's replies and transcribe audio."
+        ],
+        [
+         {
+          "b": "Hubla"
+         },
+         ": payments."
+        ],
+        [
+         {
+          "b": "Public authorities"
+         },
+         ", when required by law or court order."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "These providers process data on Toka's behalf and only for the service they provide. The data the hub receives from social media APIs does not go to any of them: it stays on our server. What leaves the hub is the post itself, sent to the network where it is published."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "11. Data outside Brazil",
+     "id": "data-outside-brazil",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Meta, Google, Microsoft, LinkedIn, TikTok, the CRM and the artificial intelligence providers store data on servers outside Brazil, mainly in the United States and Europe. These transfers follow article 33 of the LGPD and the contractual clauses these providers adopt to protect the data."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "12. Legal bases",
+     "id": "legal-bases",
+     "blocos": [
+      {
+       "t": "tabela",
+       "cab": [
+        [
+         "Purpose"
+        ],
+        [
+         "Legal basis under the LGPD"
+        ]
+       ],
+       "linhas": [
+        [
+         [
+          "Replying to your form and holding the sales conversation you asked for"
+         ],
+         [
+          "preliminary steps to a contract, at the data subject's request (art. 7, V)"
+         ]
+        ],
+        [
+         [
+          "Providing the contracted service, including the Google Ads tool"
+         ],
+         [
+          "performance of a contract (art. 7, V)"
+         ]
+        ],
+        [
+         [
+          "Measuring ads, classifying contacts and reading comments on our posts"
+         ],
+         [
+          "legitimate interest (art. 7, IX), with the right to object"
+         ]
+        ],
+        [
+         [
+          "Loading the Meta Pixel, Microsoft Clarity and the website's other measurement and advertising tools"
+         ],
+         [
+          "consent (art. 7, I), which you can withdraw at any time through the \"Cookies\" link in the footer"
+         ]
+        ],
+        [
+         [
+          "Keeping access logs and tax records"
+         ],
+         [
+          "legal obligation (art. 7, II)"
+         ]
+        ],
+        [
+         [
+          "Defending Toka in legal or administrative proceedings"
+         ],
+         [
+          "regular exercise of rights (art. 7, VI)"
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "13. How long we keep data",
+     "id": "how-long-we-keep-data",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Sales contacts"
+         },
+         " (forms, WhatsApp and CRM): while the conversation is active and for up to 2 years after the last contact."
+        ],
+        [
+         {
+          "b": "Clients"
+         },
+         ": during the contract and for 5 years after it ends, the period for tax obligations and legal defense."
+        ],
+        [
+         {
+          "b": "Website access logs"
+         },
+         ": 6 months, as required by the Marco Civil da Internet (Law 12,965/2014, art. 15)."
+        ],
+        [
+         {
+          "b": "Social media hub"
+         },
+         ": tokens and the profile name and picture are kept while the account is connected and up to 24 hours after it is disconnected. Profiles that show up when we search for a handle to mention in a post are kept for up to 30 days. Post text and media and the account ID are kept until someone asks for deletion, and are removed within 7 days of the request."
+        ],
+        [
+         {
+          "b": "Backups"
+         },
+         ": overwritten automatically, gone within 30 days."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "If you ask, we delete earlier than these periods, except for what the law requires us to keep."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "14. Your rights",
+     "id": "your-rights",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The Brazilian General Data Protection Law (Law 13,709/2018, art. 18) gives you the right to:"
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "confirm whether we process your data and access it;"
+        ],
+        [
+         "correct incomplete, inaccurate or outdated data;"
+        ],
+        [
+         "request anonymization, blocking or deletion of data that is unnecessary or processed unlawfully;"
+        ],
+        [
+         "take your data to another provider (portability);"
+        ],
+        [
+         "request deletion of data processed based on your consent, and withdraw that consent;"
+        ],
+        [
+         "know who we share your data with;"
+        ],
+        [
+         "know that you may refuse consent, and what happens if you do;"
+        ],
+        [
+         "object to processing based on legitimate interest;"
+        ],
+        [
+         "ask for a human review of a decision made solely by automated means (art. 20)."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "For any of these requests, write to mkt@tokacompany.com.br. We may ask you to confirm your identity so we never hand data to someone else. We reply within 15 days. If you believe we did not solve it, you can file a complaint with the Brazilian Data Protection Authority (ANPD) at ",
+        {
+         "a": "gov.br/anpd",
+         "href": "https://www.gov.br/anpd"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "15. Security",
+     "id": "security",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Data is kept on servers with access restricted to the team, by password. The website and the hub only load over an encrypted connection (HTTPS). Tokens and passwords are not stored in the website code, and the hub database is backed up daily. If an incident may bring you risk or harm, we will notify you and the ANPD, as required by article 48 of the LGPD."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "16. Minors",
+     "id": "minors",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The website and tools are made for professionals and businesses. We do not knowingly collect data from anyone under 18."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "17. Changes",
+     "id": "changes",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "When this policy changes, the date at the top changes with it. Any change that affects what we do with your data will be highlighted at the beginning of the page."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Contact",
+     "id": "contact",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Data Protection Officer: Tiago Santos · mkt@tokacompany.com.br",
+        {
+         "br": true
+        },
+        "Toka Company Ltda. · CNPJ 64.676.183/0001-42 · Taboão da Serra, São Paulo, Brazil"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "termos": {
+  "pt": {
+   "titulo": "Termos de Uso",
+   "vigencia": "Vigentes desde 4 de dezembro de 2026",
+   "intro": [
+    {
+     "t": "p",
+     "itens": [
+      "Estes termos valem para quem usa o site tokacompany.com.br, o WhatsApp de atendimento da Toka e as ferramentas da Toka ligadas a eles: o hub de redes sociais em social.tokacompany.com.br e a ferramenta da API do Google Ads. Quem usa qualquer um deles concorda com estes termos e com a ",
+      {
+       "a": "Política de Privacidade",
+       "href": "/privacidade"
+      },
+      "."
+     ]
+    }
+   ],
+   "secoes": [
+    {
+     "titulo": "1. Quem somos",
+     "id": "quem-somos",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "A Toka Company Ltda., CNPJ 64.676.183/0001-42, com sede em Taboão da Serra/SP, presta serviços de marketing para profissionais e clínicas de saúde."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2. O site",
+     "id": "o-site",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O site apresenta o trabalho da Toka e recebe pedidos de contato. Os exemplos, os números de clientes e as demonstrações mostram como o trabalho funciona e não são promessa de resultado para o seu caso."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3. Formulários e contato",
+     "id": "formularios-e-contato",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Ao enviar um formulário, você confirma que os dados são seus, ou que tem permissão para enviá-los, e aceita ser procurado pela Toka sobre o assunto do formulário, por telefone, WhatsApp ou e-mail. Para parar de receber mensagens, diga isso na própria conversa ou escreva para mkt@tokacompany.com.br. Não envie dados de pacientes pelos formulários nem pela conversa."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4. Atendimento por assistente virtual",
+     "id": "atendimento-por-assistente-virtual",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O primeiro atendimento no WhatsApp pode ser feito por uma assistente virtual com inteligência artificial. Ela tira dúvidas e marca horário com a equipe. Proposta, preço, prazo e contrato só valem quando uma pessoa da Toka confirma por escrito."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5. Compras",
+     "id": "compras",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Os produtos vendidos pelo site são cobrados pela Hubla. Preço, entrega e reembolso aparecem na oferta e no checkout. Valem os direitos do Código de Defesa do Consumidor, inclusive o de desistir da compra feita pela internet em até 7 dias (art. 49)."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6. O hub de redes sociais",
+     "id": "o-hub-de-redes-sociais",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O hub em social.tokacompany.com.br é uma ferramenta interna. Só a equipe da Toka tem login, e ele serve para publicar, agendar e acompanhar os números das contas da Toka Company e do Tiago Santos."
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "Quem conecta uma conta declara que é dono dela ou tem autorização para administrá-la."
+        ],
+        [
+         "Tudo o que sai pelo hub segue as regras da rede em que é publicado: os ",
+         {
+          "a": "Termos de Serviço da Meta",
+          "href": "https://www.facebook.com/terms.php"
+         },
+         ", os ",
+         {
+          "a": "Termos de Uso do Instagram",
+          "href": "https://help.instagram.com/581066165581870"
+         },
+         ", os ",
+         {
+          "a": "Termos de Uso do Threads",
+          "href": "https://help.instagram.com/769983657850450"
+         },
+         ", o ",
+         {
+          "a": "Contrato do Usuário do LinkedIn",
+          "href": "https://www.linkedin.com/legal/user-agreement"
+         },
+         " e os ",
+         {
+          "a": "Termos de Serviço do TikTok",
+          "href": "https://www.tiktok.com/legal/terms-of-service"
+         },
+         "."
+        ],
+        [
+         "O hub usa os Serviços de API do YouTube. Ao usar o hub com um canal do YouTube, você concorda em cumprir os ",
+         {
+          "a": "Termos de Serviço do YouTube",
+          "href": "https://www.youtube.com/t/terms"
+         },
+         "."
+        ],
+        [
+         "A conta pode ser desconectada a qualquer momento, no hub ou nas configurações da plataforma. O caminho de cada uma está na página de ",
+         {
+          "a": "exclusão de dados",
+          "href": "/exclusao-de-dados"
+         },
+         "."
+        ],
+        [
+         "A Toka pode suspender o acesso de quem usar o hub fora destas regras."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "7. A ferramenta da API do Google Ads",
+     "id": "a-ferramenta-da-api-do-google-ads",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "A Toka usa uma ferramenta própria que se conecta à API do Google Ads para ler os números das contas de anúncio que administra para clientes e para informar ao Google, sem dado pessoal, quais cliques viraram contato. Quem autorizou o acesso pode removê-lo quando quiser, na ",
+        {
+         "a": "página de permissões da Conta do Google",
+         "href": "https://security.google.com/settings/security/permissions"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "8. O que não é permitido",
+     "id": "o-que-nao-e-permitido",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Tentar invadir, sobrecarregar ou desmontar o site e as ferramentas; copiar dados do site com robô; usar os formulários para mandar propaganda ou para enviar dados de outra pessoa sem autorização."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "9. Marca e conteúdo",
+     "id": "marca-e-conteudo",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Os textos, as imagens, os vídeos e a marca Toka não podem ser copiados para uso comercial sem autorização por escrito."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "10. Limites",
+     "id": "limites",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "O site e as ferramentas podem mudar ou sair do ar sem aviso. As redes sociais, o Google, a Hubla e o WhatsApp são serviços de terceiros, com regras e falhas próprias, pelas quais a Toka não responde. Nada nestes termos tira de você um direito que o Código de Defesa do Consumidor dá."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "11. Mudanças",
+     "id": "mudancas",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Quando estes termos mudarem, a data no topo muda junto."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "12. Lei e foro",
+     "id": "lei-e-foro",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Estes termos seguem a lei brasileira. Se você for consumidor, vale o foro da cidade onde você mora. Nos demais casos, vale o foro da cidade da sede da Toka."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Contato",
+     "id": "contato",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "mkt@tokacompany.com.br · Toka Company Ltda. · CNPJ 64.676.183/0001-42 · Taboão da Serra/SP"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Terms of Use",
+   "vigencia": "Effective December 4, 2026",
+   "intro": [
+    {
+     "t": "p",
+     "itens": [
+      "These terms apply to anyone who uses the website tokacompany.com.br, Toka's customer service WhatsApp number and the Toka tools connected to them: the social media hub at social.tokacompany.com.br and the Google Ads API tool. By using any of them, you agree to these terms and to the ",
+      {
+       "a": "Privacy Policy",
+       "href": "/privacidade#english"
+      },
+      "."
+     ]
+    }
+   ],
+   "secoes": [
+    {
+     "titulo": "1. Who we are",
+     "id": "who-we-are",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Toka Company Ltda., CNPJ 64.676.183/0001-42, headquartered in Taboão da Serra, São Paulo, Brazil, provides marketing services to healthcare professionals and clinics."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2. The website",
+     "id": "the-website",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The website presents Toka's work and receives contact requests. Examples, client figures and demos show how the work is done and are not a promise of results for your case."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3. Forms and contact",
+     "id": "forms-and-contact",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "By submitting a form, you confirm that the data is yours, or that you are allowed to send it, and you agree to be contacted by Toka about the subject of the form by phone, WhatsApp or email. To stop receiving messages, just say so in the conversation or write to mkt@tokacompany.com.br. Do not send patient data through the forms or the chat."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4. Virtual assistant",
+     "id": "virtual-assistant",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The first replies on WhatsApp may come from a virtual assistant powered by artificial intelligence. It answers questions and books time with the team. Proposals, prices, deadlines and contracts are only valid when confirmed in writing by a person at Toka."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5. Purchases",
+     "id": "purchases",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Products sold through the website are charged by Hubla. Price, delivery and refund terms appear in the offer and at checkout. Your rights under the Brazilian Consumer Protection Code apply, including the right to cancel an online purchase within 7 days (art. 49)."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6. The social media hub",
+     "id": "the-social-media-hub",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The hub at social.tokacompany.com.br is an internal tool. Only the Toka team has a login, and it is used to publish, schedule and track the numbers of the Toka Company and Tiago Santos accounts."
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "Whoever connects an account declares that they own it or are authorized to manage it."
+        ],
+        [
+         "Everything published through the hub follows the rules of the network where it is posted: the ",
+         {
+          "a": "Meta Terms of Service",
+          "href": "https://www.facebook.com/terms.php"
+         },
+         ", the ",
+         {
+          "a": "Instagram Terms of Use",
+          "href": "https://help.instagram.com/581066165581870"
+         },
+         ", the ",
+         {
+          "a": "Threads Terms of Use",
+          "href": "https://help.instagram.com/769983657850450"
+         },
+         ", the ",
+         {
+          "a": "LinkedIn User Agreement",
+          "href": "https://www.linkedin.com/legal/user-agreement"
+         },
+         " and the ",
+         {
+          "a": "TikTok Terms of Service",
+          "href": "https://www.tiktok.com/legal/terms-of-service"
+         },
+         "."
+        ],
+        [
+         "The hub uses YouTube API Services. By using the hub with a YouTube channel, you agree to be bound by the ",
+         {
+          "a": "YouTube Terms of Service",
+          "href": "https://www.youtube.com/t/terms"
+         },
+         "."
+        ],
+        [
+         "An account can be disconnected at any time, in the hub or in the platform's settings. The path for each one is on the ",
+         {
+          "a": "data deletion page",
+          "href": "/exclusao-de-dados#english"
+         },
+         "."
+        ],
+        [
+         "Toka may suspend access for anyone who uses the hub outside these rules."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "7. The Google Ads API tool",
+     "id": "the-google-ads-api-tool",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Toka uses its own tool that connects to the Google Ads API to read the numbers of the advertising accounts it manages for clients and to tell Google, with no personal data, which clicks became contacts. Whoever authorized access can remove it at any time on the ",
+        {
+         "a": "Google security settings page",
+         "href": "https://security.google.com/settings/security/permissions"
+        },
+        "."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "8. What is not allowed",
+     "id": "what-is-not-allowed",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Trying to break into, overload or take apart the website and the tools; scraping data from the website with bots; using the forms to send spam or to submit someone else's data without authorization."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "9. Brand and content",
+     "id": "brand-and-content",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The texts, images, videos and the Toka brand may not be copied for commercial use without written permission."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "10. Limitations",
+     "id": "limitations",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The website and the tools may change or go offline without notice. Social networks, Google, Hubla and WhatsApp are third-party services with their own rules and failures, for which Toka is not responsible. Nothing in these terms takes away any right you have under the Brazilian Consumer Protection Code."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "11. Changes",
+     "id": "changes",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "When these terms change, the date at the top changes with it."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "12. Governing law and venue",
+     "id": "governing-law-and-venue",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "These terms are governed by Brazilian law. If you are a consumer, the courts of the city where you live have jurisdiction. In all other cases, the courts of the city where Toka is headquartered have jurisdiction."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Contact",
+     "id": "contact",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "mkt@tokacompany.com.br · Toka Company Ltda. · CNPJ 64.676.183/0001-42 · Taboão da Serra, São Paulo, Brazil"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "exclusao-de-dados": {
+  "pt": {
+   "titulo": "Exclusão de dados",
+   "vigencia": "Vigente desde 4 de dezembro de 2026",
+   "intro": [
+    {
+     "t": "p",
+     "itens": [
+      "Você pode pedir que a Toka apague os seus dados a qualquer momento: os que você mandou pelo site ou pelo WhatsApp e os que recebemos pelo Facebook, Instagram, Threads, Google, YouTube, LinkedIn ou TikTok. Esta página mostra como."
+     ]
+    }
+   ],
+   "secoes": [
+    {
+     "titulo": "1. Peça por e-mail",
+     "id": "peca-por-e-mail",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Escreva para ",
+        {
+         "b": "mkt@tokacompany.com.br"
+        },
+        " com o assunto \"Exclusão de dados\" e diga:"
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "o seu nome;"
+        ],
+        [
+         "o e-mail, o telefone, o @ ou o nome da conta ou página que você usou com a gente;"
+        ],
+        [
+         "se quer apagar tudo ou só uma parte."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Se precisarmos confirmar que o pedido é seu, mandamos uma pergunta pelo mesmo e-mail. Não pedimos documento além do necessário."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2. Prazos",
+     "id": "prazos",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "Respondemos em até 15 dias, com a confirmação do que foi apagado."
+        ],
+        [
+         "Dados recebidos das plataformas (Meta, Google e YouTube, LinkedIn e TikTok) saem da nossa base em até 7 dias corridos depois do pedido."
+        ],
+        [
+         "As cópias de segurança são substituídas automaticamente e deixam de existir em até 30 dias."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3. Tire o acesso direto na plataforma",
+     "id": "tire-o-acesso-direto-na-plataforma",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Se uma conta sua está conectada ao hub de redes sociais da Toka, você pode tirar o acesso sem falar com a gente:"
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Facebook"
+         },
+         ": em ",
+         {
+          "a": "Integrações comerciais",
+          "href": "https://www.facebook.com/settings?tab=business_tools"
+         },
+         " ou ",
+         {
+          "a": "Apps e sites",
+          "href": "https://www.facebook.com/settings?tab=applications"
+         },
+         ", encontre o app da Toka e clique em Remover."
+        ],
+        [
+         {
+          "b": "Instagram"
+         },
+         ": em ",
+         {
+          "a": "Apps e sites",
+          "href": "https://www.instagram.com/accounts/manage_access/"
+         },
+         ", encontre o app da Toka e clique em Remover."
+        ],
+        [
+         {
+          "b": "Threads"
+         },
+         ": no app, vá em Configurações > Conta > Permissões de sites e remova o app da Toka."
+        ],
+        [
+         {
+          "b": "Google e YouTube"
+         },
+         ": em ",
+         {
+          "a": "Permissões da Conta do Google",
+          "href": "https://security.google.com/settings/security/permissions"
+         },
+         ", escolha o app da Toka e clique em Remover acesso."
+        ],
+        [
+         {
+          "b": "LinkedIn"
+         },
+         ": em ",
+         {
+          "a": "Serviços permitidos",
+          "href": "https://www.linkedin.com/psettings/permitted-services"
+         },
+         ", encontre o app da Toka e clique em Remover."
+        ],
+        [
+         {
+          "b": "TikTok"
+         },
+         ": no app, vá em Configurações e privacidade > Segurança e permissões > Permissões de apps e serviços e remova o app da Toka."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Quando o acesso é removido na plataforma, o token deixa de funcionar e paramos de acessar a conta na mesma hora. Para apagar o que ainda guardamos dela, mande também o e-mail do item 1."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "Quando a conta é desconectada do hub, uma rotina diária apaga o token de acesso, o token de renovação, o nome e a foto do perfil, e em até 24 horas perdemos o acesso a ela. Ficam fora dessa rotina o texto e a mídia (imagens e vídeos) dos posts agendados ou publicados pelo hub e o ID da conta. Esses itens saem pelo e-mail do item 1, em até 7 dias. O nome, o @ e a foto dos perfis que aparecem quando buscamos um @ para marcar num post saem sozinhos em até 30 dias, ou antes, pelo mesmo e-mail."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4. Só quer parar de receber mensagens?",
+     "id": "so-quer-parar-de-receber-mensagens",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Diga isso na própria conversa do WhatsApp ou responda o nosso e-mail. Paramos de procurar você, e os seus dados só são apagados se você pedir."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5. O que fica guardado mesmo depois do pedido",
+     "id": "o-que-fica-guardado-mesmo-depois-do-pedido",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "A lei obriga a guardar algumas coisas por um tempo: os registros de acesso ao site (6 meses, pelo Marco Civil da Internet) e os contratos e documentos fiscais de quem foi cliente (5 anos). Esses dados ficam bloqueados, servem só para cumprir a lei e são apagados quando o prazo termina."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "O que já foi publicado nas redes e o que as próprias plataformas guardam nos sistemas delas, como os dados do Pixel na Meta, seguem as regras de cada plataforma. Se um comentário seu ou uma menção a você aparece num post nosso e você quer que saia, peça no mesmo e-mail e removemos do nosso lado."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Contato",
+     "id": "contato",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Encarregado: Tiago Santos · mkt@tokacompany.com.br",
+        {
+         "br": true
+        },
+        "Toka Company Ltda. · CNPJ 64.676.183/0001-42 · Taboão da Serra/SP",
+        {
+         "br": true
+        },
+        "Mais detalhes na ",
+        {
+         "a": "Política de Privacidade",
+         "href": "/privacidade"
+        },
+        "."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Data Deletion",
+   "vigencia": "Effective December 4, 2026",
+   "intro": [
+    {
+     "t": "p",
+     "itens": [
+      "You can ask Toka to delete your data at any time: the data you sent through the website or WhatsApp and the data we received through Facebook, Instagram, Threads, Google, YouTube, LinkedIn or TikTok. This page shows how."
+     ]
+    }
+   ],
+   "secoes": [
+    {
+     "titulo": "1. Request by email",
+     "id": "request-by-email",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Write to ",
+        {
+         "b": "mkt@tokacompany.com.br"
+        },
+        " with the subject \"Data deletion\" and include:"
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "your name;"
+        ],
+        [
+         "the email, phone number, handle, or account or Page name you used with us;"
+        ],
+        [
+         "whether you want everything deleted or only part of it."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "If we need to confirm that the request is yours, we will send one question to the same email address. We never ask for more documents than necessary."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2. Deadlines",
+     "id": "deadlines",
+     "blocos": [
+      {
+       "t": "lista",
+       "itens": [
+        [
+         "We reply within 15 days, confirming what was deleted."
+        ],
+        [
+         "Data received from the platforms (Meta, Google and YouTube, LinkedIn and TikTok) is removed from our database within 7 calendar days of the request."
+        ],
+        [
+         "Backups are overwritten automatically and are gone within 30 days."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3. Remove access directly in the platform",
+     "id": "remove-access-directly-in-the-platform",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "If one of your accounts is connected to Toka's social media hub, you can remove access without contacting us:"
+       ]
+      },
+      {
+       "t": "lista",
+       "itens": [
+        [
+         {
+          "b": "Facebook"
+         },
+         ": in ",
+         {
+          "a": "Business Integrations",
+          "href": "https://www.facebook.com/settings?tab=business_tools"
+         },
+         " or ",
+         {
+          "a": "Apps and Websites",
+          "href": "https://www.facebook.com/settings?tab=applications"
+         },
+         ", find the Toka app and click Remove."
+        ],
+        [
+         {
+          "b": "Instagram"
+         },
+         ": in ",
+         {
+          "a": "Apps and Websites",
+          "href": "https://www.instagram.com/accounts/manage_access/"
+         },
+         ", find the Toka app and click Remove."
+        ],
+        [
+         {
+          "b": "Threads"
+         },
+         ": in the app, go to Settings > Account > Website permissions and remove the Toka app."
+        ],
+        [
+         {
+          "b": "Google and YouTube"
+         },
+         ": in ",
+         {
+          "a": "Google Account permissions",
+          "href": "https://security.google.com/settings/security/permissions"
+         },
+         ", select the Toka app and click Remove access."
+        ],
+        [
+         {
+          "b": "LinkedIn"
+         },
+         ": in ",
+         {
+          "a": "Permitted services",
+          "href": "https://www.linkedin.com/psettings/permitted-services"
+         },
+         ", find the Toka app and click Remove."
+        ],
+        [
+         {
+          "b": "TikTok"
+         },
+         ": in the app, go to Settings and privacy > Security and permissions > Apps and services permissions and remove the Toka app."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "When access is removed in the platform, the token stops working and we stop accessing the account immediately. To delete what we still hold about it, also send the email in step 1."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "When the account is disconnected from the hub, a daily routine deletes the access token, the refresh token and the profile name and picture, so within 24 hours we lose access to it. This routine does not cover the text and media (images and videos) of posts scheduled or published through the hub or the account ID. These are deleted through the email in step 1, within 7 days. The name, handle and picture of profiles that show up when we search for a handle to mention in a post are deleted automatically within 30 days, or sooner through the same email."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4. Just want to stop receiving messages?",
+     "id": "just-want-to-stop-receiving-messages",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Say so in the WhatsApp conversation or reply to our email. We will stop contacting you, and your data is only deleted if you ask."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5. What we keep even after a request",
+     "id": "what-we-keep-even-after-a-request",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "The law requires us to keep some records for a period: website access logs (6 months, under the Marco Civil da Internet) and contracts and tax records of former clients (5 years). This data is blocked, used only to comply with the law and deleted when the period ends."
+       ]
+      },
+      {
+       "t": "p",
+       "itens": [
+        "What has already been published on social networks, and what the platforms keep in their own systems, such as Meta Pixel data, follows each platform's rules. If a comment of yours or a mention of you appears in one of our posts and you want it removed, ask in the same email and we will remove it on our side."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Contact",
+     "id": "contact",
+     "blocos": [
+      {
+       "t": "p",
+       "itens": [
+        "Data Protection Officer: Tiago Santos · mkt@tokacompany.com.br",
+        {
+         "br": true
+        },
+        "Toka Company Ltda. · CNPJ 64.676.183/0001-42 · Taboão da Serra, São Paulo, Brazil",
+        {
+         "br": true
+        },
+        "More details in the ",
+        {
+         "a": "Privacy Policy",
+         "href": "/privacidade#english"
+        },
+        "."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

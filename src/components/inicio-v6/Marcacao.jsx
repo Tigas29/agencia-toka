@@ -6,6 +6,8 @@ import { memo } from "react";
    Com "menos movimento" ligado (`reduz`), os vídeos nascem sem autoplay e sem
    preload: ficam no pôster. A troca da preferência com a página aberta é do
    movimento.js. */
+import Rodape from "./Rodape";
+
 function Marcacao({ aplicar, cliqueAplicar, reduz }) {
   return (
     <>
@@ -232,19 +234,7 @@ function Marcacao({ aplicar, cliqueAplicar, reduz }) {
       <i className="fio" aria-hidden="true"><b className="fio-on" /></i>
     </main>
 
-    <footer className="rodape"><div className="in"><div className="col">
-      <div>
-        <div><a className="marca" href="#" data-ir="topo" aria-label="Toka, início"><img src="/inicio/img/logo-tinta.png" alt="Toka" width="74" height="24" /></a><p className="assina">Toka · Assessoria do caminho do paciente</p></div>
-        <ul>
-          <li><span>WhatsApp</span><a href="https://api.whatsapp.com/send/?phone=5511996865057&text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Toka%20e%20quero%20diagnosticar%20a%20minha%20opera%C3%A7%C3%A3o." target="_blank" rel="noopener">+55 11 99686-5057</a></li>
-          <li><span>E-mail</span><span className="valor">mkt@tokacompany.com.br</span></li>
-          <li><span>Instagram</span><a href="https://www.instagram.com/toka.med/" target="_blank" rel="noopener">@toka.med</a></li>
-          <li><span>Privacidade</span><a href="/privacidade">Política de privacidade</a></li>
-          <li><span>Termos</span><a href="/termos">Termos de uso</a></li>
-        </ul>
-      </div>
-      <p className="legal">© 2026 Toka Company</p>
-    </div></div></footer>
+    <Rodape irTopo />
     </>
   );
 }
