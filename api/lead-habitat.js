@@ -6,7 +6,7 @@
  * (Especialidade, Cidade (site)) e entram também na nota da linha do tempo.
  * Este caminho NÃO manda mensagem a ninguém: a boas-vindas da Ana só nasce do formulário da Meta.
  */
-import { ETAPA_ENTRADA, anota, criarCard, notaDe } from "./_orbita.js";
+import { ETAPA_ENTRADA, anota, criarCard, notaDe, orbita } from "./_orbita.js";
 
 /** Espelho opcional: se existir, recebe uma cópia crua do payload. */
 const WEBHOOK_ESPELHO = process.env.TOKA_WEBHOOK_ESPELHO || "";
@@ -42,6 +42,7 @@ export default async function handler(req, res) {
         .filter(Boolean)
         .join("\n")
     );
+    await orbita(`/leads/${r.id}/abertura-site`, { metodo: "POST" }).catch((e) => console.error("[toka/habitat] abertura-site falhou:", e.message, "lead:", r.id));
     responder({ kommo_lead_id: r.id, orbita_lead_id: r.id });
   } catch (erro) {
     console.error("[toka/habitat] falha ao gravar no Órbita:", erro.message, "payload:", JSON.stringify(p));
