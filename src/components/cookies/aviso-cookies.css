@@ -1,0 +1,46 @@
+/* Aviso de cookies. Tokens do DS da Toka (papel, tinta, corpo, linha; Host Grotesk; geometria reta).
+   Curva: ≈ ease.trajeto do MOTION (saiRapido, cubic-bezier(.33,1,.68,1)); entrada 320 ms, saída 200 ms. */
+.ck {
+  --ck-papel: #faf9f6; --ck-tinta: #121a30; --ck-corpo: #2b3245; --ck-linha: rgba(18, 26, 48, 0.18);
+  position: fixed; z-index: 1000; left: 0; right: 0; bottom: 0;
+  display: flex; flex-direction: column; gap: 12px;
+  padding: 14px 18px calc(14px + env(safe-area-inset-bottom, 0px));
+  background: var(--ck-papel); color: var(--ck-corpo); border-top: 1px solid var(--ck-linha);
+  font-family: "Host Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif; font-size: 0.9375rem; line-height: 1.45;
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 200ms cubic-bezier(0.33, 1, 0.68, 1), transform 200ms cubic-bezier(0.33, 1, 0.68, 1);
+  -webkit-font-smoothing: antialiased; box-sizing: border-box;
+}
+.ck.ck-on { opacity: 1; transform: none; transition-duration: 320ms; }
+.ck *, .ck { box-sizing: border-box; }
+.ck:focus { outline: none; }
+.ck:focus-visible { outline: 2px solid var(--ck-tinta); outline-offset: -4px; }
+.ck-txt { margin: 0; max-width: 62ch; text-wrap: pretty; }
+.ck-txt a { color: var(--ck-tinta); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(18, 26, 48, 0.4); }
+.ck-txt a:hover { text-decoration-color: var(--ck-tinta); }
+.ck-atual { color: var(--ck-tinta); }
+.ck-acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+/* Recusar e Aceitar são o mesmo botão: mesma caixa, mesma cor, mesmo peso. */
+.ck-btn {
+  min-height: 44px; padding: 10px 20px; margin: 0; cursor: pointer;
+  font: inherit; font-size: 0.9375rem; color: var(--ck-tinta); background: transparent;
+  border: 1px solid var(--ck-tinta); border-radius: 0;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.ck-btn:focus-visible { outline: 2px solid var(--ck-tinta); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .ck-btn:hover { background: var(--ck-tinta); color: var(--ck-papel); } }
+.ck-btn:active { background: var(--ck-tinta); color: var(--ck-papel); }
+
+@media (min-width: 700px) {
+  .ck { flex-direction: row; align-items: center; justify-content: space-between; gap: 32px; padding: 16px max(24px, calc((100vw - 1280px) / 2 + 24px)) calc(16px + env(safe-area-inset-bottom, 0px)); }
+  .ck-acoes { display: flex; flex: none; gap: 10px; }
+  .ck-btn { min-width: 112px; }
+}
+
+/* O fim da página nunca fica atrás do aviso; barras fixas de CTA sobem junto. */
+html.cookies-aberto body { padding-bottom: var(--cookies-h, 0px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ck { transform: none; transition: opacity 120ms linear; }
+  .ck.ck-on { transition-duration: 120ms; }
+}

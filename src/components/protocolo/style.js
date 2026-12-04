@@ -172,7 +172,7 @@ export const Barra = styled.div`
     position: fixed;
     left: 0;
     right: 0;
-    bottom: 0;
+    bottom: var(--cookies-h, 0px);
     z-index: 20;
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     background: var(--fundo);

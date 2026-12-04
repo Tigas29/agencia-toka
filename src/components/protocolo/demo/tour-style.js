@@ -1232,7 +1232,7 @@ export const Guia = styled.section`
 
 export const BarraProximo = styled.div`
   position: sticky;
-  bottom: 0;
+  bottom: var(--cookies-h, 0px);
   z-index: 5;
   margin: 0 -20px;
   padding: 10px 20px calc(10px + env(safe-area-inset-bottom));

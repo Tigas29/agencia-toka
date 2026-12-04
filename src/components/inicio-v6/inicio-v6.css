@@ -332,11 +332,15 @@ html.lenis, html.lenis body { height: auto; }
 .iv6 .rodape li span:first-child { color: var(--fraca); font-size: 0.8125rem; }
 .iv6 .rodape li a, .iv6 .rodape li .valor { text-decoration: none; overflow-wrap: anywhere; }
 .iv6 .rodape li .valor { user-select: all; }
+.iv6 .rodape li .ck-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; min-height: 24px; }
+.iv6 .rodape li .ck-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .iv6 .rodape li a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .iv6 .rodape .legal { margin-top: 32px; font-size: 0.8125rem; color: var(--fraca); }
 @media (min-width: 900px) {
   .iv6 .rodape .col > div { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
-  .iv6 .rodape ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .iv6 .rodape ul { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .iv6 .rodape li { grid-column: span 3; }
+  .iv6 .rodape li:nth-child(-n+3) { grid-column: span 4; }
 }
 @media (prefers-reduced-motion: reduce) {
   .iv6 .ui-cursor { animation: none; }
@@ -346,7 +350,7 @@ html.lenis, html.lenis body { height: auto; }
 
 /* Área de toque de 44 px (WCAG 2.5.8 / 2.5.5) sem mexer no desenho: um pseudo-elemento
    transparente estende a área clicável na vertical; a caixa visível não muda. */
-.iv6 .ligacao, .iv6 .topo nav a, .iv6 .rodape li a { position: relative; }
-.iv6 .ligacao::after, .iv6 .topo nav a::after, .iv6 .rodape li a::after {
+.iv6 .ligacao, .iv6 .topo nav a, .iv6 .rodape li a, .iv6 .rodape li .ck-link { position: relative; }
+.iv6 .ligacao::after, .iv6 .topo nav a::after, .iv6 .rodape li a::after, .iv6 .rodape li .ck-link::after {
   content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 46px; transform: translateY(-50%);
 }

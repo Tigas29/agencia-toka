@@ -1,3 +1,4 @@
+import { consentido } from "../cookies/consentimento";
 /**
  * Captura e envio do lead da página /habitat.
  *
@@ -126,7 +127,7 @@ export function track(evento, dados = {}, userData = null) {
     if (typeof window.fbq === "function")
       window.fbq("track", evento, dados, { eventID: eventId });
 
-    if (Array.isArray(window.dataLayer))
+    if (consentido() && Array.isArray(window.dataLayer))
       window.dataLayer.push({
         event: `toka_${evento}`,
         ...dados,
