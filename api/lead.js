@@ -80,6 +80,11 @@ export default async function handler(req, res) {
         }
       }
       await anota(id, [notaDe(p, nomeForm, { parcial: false, aprovado }), ...perdidos].join("\n"));
+      // Lead COMPLETO e APROVADO: pede a boas-vindas da Ana (o Órbita agenda 3 min depois e aplica todas as guardas e o interruptor).
+      // Parcial e reprovado nunca chegam aqui. Falha daqui não derruba nada: o card já existe.
+      if (aprovado) {
+        await orbita(`/leads/${id}/abertura-site`, { metodo: "POST" }).catch((e) => console.error("[toka/lead] abertura-site falhou:", e.message, "lead:", id));
+      }
     }
 
     responder({ kommo_lead_id: id, orbita_lead_id: id });
